@@ -22,6 +22,13 @@ export default function LocalGuide({ local }: { local: BairroInfo }) {
         <p>{localContext(local)}</p>
         <p>{city ? 'Como a visita envolve outro município, combine a forma de contato para receber o orçamento e confirmar a retirada. O envio de uma mensagem não reserva uma peça nem confirma o início do reparo.' : 'O endereço da loja é diferente da área de origem do cliente. Consulte a rota atual no mapa e confirme o horário com a unidade, sobretudo em feriados.'}</p>
       </section>
+      {(local.slug === 'guaira' || local.slug === 'alto-boqueirao') && <section className="sc-local-panel" aria-labelledby="antes-da-visita">
+        <h2 id="antes-da-visita">Antes de ir à unidade {local.nome}</h2>
+        {local.slug === 'guaira'
+          ? <p>Se a tela falha só em parte do dia, anote se acontece durante chamadas, ao digitar ou quando o aparelho está carregando. Ao pedir avaliação na loja do Mercado Goes da Rua Maria Moscardi Fanini, 261, diga que prefere a unidade Guaíra e informe a marca e o modelo.</p>
+          : <p>Se o telefone desliga mesmo indicando carga, anote a porcentagem aproximada e o que você estava fazendo. Ao pedir avaliação na loja do Mercado Goes da Rua Pastor Antônio Polito, 1805, indique a unidade Alto Boqueirão e confirme se precisa levar o cabo usado no dia a dia.</p>}
+        <p><a href="#unidades-locais">Ver telefone, WhatsApp e mapa das unidades</a></p>
+      </section>}
       <section aria-labelledby="sintomas">
         <p className="sc-local-eyebrow">Antes do diagnóstico</p>
         <h2 id="sintomas">Explique o sintoma, sem tentar adivinhar a peça</h2>
