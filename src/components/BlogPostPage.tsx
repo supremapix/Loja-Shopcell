@@ -141,11 +141,11 @@ export default function BlogPostPage() {
             </div>
 
             {/* Featured Image */}
-            <div className="secondary-article-image rounded-2xl overflow-hidden bg-slate-900 aspect-16/9">
+            <div className="secondary-article-image rounded-2xl overflow-hidden bg-slate-900">
               <img 
                 src={post.image} 
                 alt={post.title}
-                className="w-full h-full object-cover"
+                className="w-full h-auto block"
               />
             </div>
 
