@@ -16,7 +16,7 @@ export default function SupremaCredit() {
         aria-label="Suprema Sites Express: conheça nosso site (abre em nova aba)"
       >
         <span className="suprema-signature-logo">
-          <img src="/images/suprema-logo.webp" alt="Suprema Mídia" width="649" height="185" loading="lazy" decoding="async" />
+          <img src="https://img.supremamidia.com/suprema-img.png" alt="Suprema Mídia" width="649" height="185" loading="lazy" decoding="async" />
         </span>
         <span className="suprema-signature-name"><strong>Suprema Sites Express</strong><span>Conheça nosso site <ArrowUpRight size={17} aria-hidden="true" /></span></span>
       </a>

@@ -17,6 +17,8 @@ Allow: /troca-de-celular-curitiba
 Allow: /celular-com-garantia-curitiba
 Allow: /loja-de-celulares-perto-de-mim
 Allow: /bairro/
+Allow: /blog
+Allow: /blog/
 Allow: /llms.txt
 Allow: /llms-full.txt
 

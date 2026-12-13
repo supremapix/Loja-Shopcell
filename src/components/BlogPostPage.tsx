@@ -59,6 +59,20 @@ export default function BlogPostPage() {
         {JSON.stringify(articleSchema)}
       </script>
 
+      {post.faq && post.faq.length > 0 && (
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": post.faq.map((item) => ({
+              "@type": "Question",
+              "name": item.question,
+              "acceptedAnswer": { "@type": "Answer", "text": item.answer }
+            }))
+          })}
+        </script>
+      )}
+
       <Navbar 
         cartCount={0}
         onOpenCart={() => {}}
@@ -140,6 +154,19 @@ export default function BlogPostPage() {
               className="secondary-prose prose prose-slate max-w-none prose-headings:font-display prose-headings:font-bold prose-headings:text-slate-900 prose-h2:text-xl prose-h2:mt-8 prose-h2:mb-4 prose-h3:text-lg prose-p:text-slate-600 prose-p:leading-relaxed prose-li:text-slate-600"
               dangerouslySetInnerHTML={{ __html: post.contentHtml }}
             />
+
+            {/* FAQ */}
+            {post.faq && post.faq.length > 0 && (
+              <section aria-label="Perguntas frequentes" className="space-y-4">
+                <h2 className="text-xl font-display font-black text-slate-900">Perguntas frequentes</h2>
+                {post.faq.map((item, idx) => (
+                  <div key={idx} className="border border-slate-200 rounded-2xl p-5 space-y-2">
+                    <h3 className="font-display font-bold text-slate-900">{item.question}</h3>
+                    <p className="text-slate-600 text-sm leading-relaxed">{item.answer}</p>
+                  </div>
+                ))}
+              </section>
+            )}
 
             {/* Call to Action Box */}
             <div className="bg-slate-950 text-white rounded-2xl p-6 sm:p-8 space-y-4">
