@@ -160,5 +160,90 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>Use carregadores de qualidade, evite deixar o celular no calor, como dentro do carro no sol, e não se preocupe em descarregar até zero: as baterias atuais preferem cargas parciais ao longo do dia. Se notar qualquer comportamento estranho após o reparo, volte à loja: o serviço tem garantia e a equipe reavalia o aparelho.</p>
       <p>Seu celular não aguenta mais o dia? Chame a SUNCELL no WhatsApp, conte os sintomas e informe o modelo. A gente orienta você e agenda o melhor caminho para recuperar a autonomia do aparelho.</p>
     `
+  },
+  "conserto-de-iphone-em-curitiba": {
+    slug: "conserto-de-iphone-em-curitiba",
+    title: "Conserto de iPhone em Curitiba: Tela, Bateria, Câmera e Placa",
+    metaDescription: "Seu iPhone quebrou em Curitiba? Veja os reparos mais procurados, quando vale consertar e onde fazer com diagnóstico gratuito na SUNCELL, no Guaíra e no Alto Boqueirão.",
+    category: "Assistência Técnica",
+    date: "14 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-conserto-de-iphone-curitiba.svg",
+    summary: "Guia completo sobre conserto de iPhone em Curitiba: troca de tela e bateria, câmera, conector de carga, Face ID e placa, como funciona o diagnóstico gratuito e onde ficam as duas lojas SUNCELL dentro do Mercado Goes.",
+    tags: ["Conserto de iPhone", "Assistência iPhone Curitiba", "Troca de Tela iPhone", "Bateria iPhone"],
+    faq: [
+      { question: "Onde consertar iPhone em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Quais reparos de iPhone a SUNCELL faz?", answer: "Troca de tela, troca de bateria, câmera, conector de carga, alto-falante, microfone, botões, tampa traseira e avaliação de placa. Informe o modelo exato pelo WhatsApp para confirmarmos a peça antes da sua visita." },
+      { question: "O conserto do iPhone apaga meus dados?", answer: "Reparos como tela e bateria não apagam fotos, conversas e aplicativos. Mesmo assim, recomendamos manter o backup do iCloud ou do computador em dia antes de qualquer serviço." },
+      { question: "Vale a pena consertar um iPhone mais antigo?", answer: "Na maioria dos casos, sim, principalmente quando o problema é tela ou bateria e o restante do aparelho está bom. No diagnóstico gratuito a equipe avalia o estado geral e você decide com o orçamento em mãos, sem compromisso." },
+      { question: "Preciso agendar o conserto?", answer: "Não é obrigatório, mas chamar antes no WhatsApp informando o modelo e o defeito agiliza tudo: a loja confirma a disponibilidade da peça e orienta qual unidade fica mais prática para você." }
+    ],
+    contentHtml: `
+      <h2>iPhone quebrado em Curitiba: consertar costuma valer a pena</h2>
+      <p>O <strong>conserto de iPhone em Curitiba</strong> é um dos serviços mais procurados em assistência técnica, e por um motivo simples: o aparelho costuma continuar rápido e atualizado por anos, então trocar a peça defeituosa devolve o celular ao uso pleno por muito menos do que um modelo novo. Tela trincada, bateria que não dura o dia, câmera embaçada ou conector que só carrega em certa posição são problemas com solução conhecida e reparo bem definido.</p>
+      <p>Antes de qualquer decisão, o passo certo é o <strong>diagnóstico gratuito</strong>: ele separa o defeito real de sintomas parecidos. Um iPhone que desliga sozinho, por exemplo, pode ser bateria desgastada, mas também pode ser outro componente. Diagnosticar antes evita trocar peça à toa.</p>
+      <h2>Reparos de iPhone mais procurados</h2>
+      <ul>
+        <li><strong>Troca de tela:</strong> vidro trincado, manchas, listras, touch falhando ou tela preta com o aparelho ligando.</li>
+        <li><strong>Troca de bateria:</strong> autonomia curta, desligamentos inesperados, porcentagem instável ou bateria estufada levantando a tela.</li>
+        <li><strong>Câmera:</strong> imagem embaçada, tremendo, com manchas ou câmera que não abre, comum depois de quedas.</li>
+        <li><strong>Conector de carga:</strong> só carrega com o cabo em certa posição, carrega muito devagar ou não reconhece o carregador.</li>
+        <li><strong>Áudio e botões:</strong> alto-falante baixo ou chiando, microfone falhando em ligações, botões duros ou sem resposta.</li>
+        <li><strong>Tampa traseira e carcaça:</strong> vidro traseiro quebrado e amassados que comprometem o uso e a proteção interna.</li>
+        <li><strong>Placa:</strong> aparelho que não liga, não carrega ou apresentou defeito depois de contato com água passa por avaliação específica.</li>
+      </ul>
+      <h2>Como funciona o atendimento na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, você chega, a equipe testa o aparelho na sua frente e apresenta o diagnóstico com o orçamento e as condições de garantia do serviço. Só depois da sua autorização o reparo começa. Como cada geração de iPhone usa peças próprias, o ideal é chamar no WhatsApp informando o modelo exato, como iPhone 11, 12, 13, 14 ou 15, para a loja confirmar a disponibilidade antes de você sair de casa.</p>
+      <p>Também atendemos <strong>Xiaomi, Samsung, Motorola e Realme</strong>, então se a família tem aparelhos de marcas diferentes, dá para resolver tudo no mesmo lugar, com o mesmo padrão de diagnóstico e garantia.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul de Curitiba.</p>
+      <p>Moradores de São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também são atendidos nas duas lojas. Veja aqui no site as páginas de atendimento por bairro e cidade para escolher a unidade mais perto do seu caminho.</p>
+      <h2>Depois do conserto: proteja o iPhone</h2>
+      <p>Com o reparo feito e testado, película de vidro bem aplicada e capinha com bordas elevadas reduzem muito a chance de repetir o problema. Na própria loja você encontra acessórios e já sai com a película aplicada. Mantenha também o backup em dia: ele é a sua segurança para qualquer imprevisto futuro.</p>
+      <p>Seu iPhone apresentou algum defeito? Chame a SUNCELL no WhatsApp, informe o modelo e descreva o problema. A gente orienta você sobre a melhor unidade e os próximos passos para deixar o aparelho como novo.</p>
+    `
+  },
+  "conserto-de-xiaomi-em-curitiba": {
+    slug: "conserto-de-xiaomi-em-curitiba",
+    title: "Conserto de Xiaomi em Curitiba: Tela, Bateria e Conector de Carga",
+    metaDescription: "Xiaomi com tela quebrada, bateria fraca ou sem carregar em Curitiba? Veja os reparos mais procurados e onde consertar com diagnóstico gratuito na SUNCELL, no Guaíra e no Alto Boqueirão.",
+    category: "Assistência Técnica",
+    date: "14 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-conserto-de-xiaomi-curitiba.svg",
+    summary: "Guia completo sobre conserto de Xiaomi em Curitiba: linhas Redmi, Redmi Note, Poco e Mi, troca de tela e bateria, conector de carga, câmera e placa, com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Conserto de Xiaomi", "Assistência Xiaomi Curitiba", "Redmi Note", "Troca de Tela Xiaomi"],
+    faq: [
+      { question: "Onde consertar Xiaomi em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Vocês consertam Redmi, Redmi Note e Poco?", answer: "Sim. Atendemos as principais linhas da Xiaomi, incluindo Redmi, Redmi Note, Poco e Mi, além de iPhone, Samsung, Motorola e Realme. Informe o modelo exato pelo WhatsApp para confirmarmos a peça." },
+      { question: "Meu Xiaomi não carrega. O que pode ser?", answer: "As causas mais comuns são conector de carga desgastado ou com sujeira, cabo ou carregador com defeito e bateria no fim da vida útil. No diagnóstico gratuito a equipe testa cada possibilidade antes de indicar o reparo." },
+      { question: "A troca de tela ou bateria apaga meus dados?", answer: "Não. Esses reparos não apagam fotos, conversas e aplicativos. Ainda assim, manter o backup atualizado é sempre recomendado antes de qualquer serviço." },
+      { question: "Preciso agendar o conserto do Xiaomi?", answer: "Não é obrigatório, mas chamar antes no WhatsApp com o modelo e o defeito agiliza o atendimento: a loja confirma a disponibilidade da peça e indica a unidade mais prática para você." }
+    ],
+    contentHtml: `
+      <h2>Conserto de Xiaomi em Curitiba: reparo certo para cada linha</h2>
+      <p>A Xiaomi está entre as marcas mais usadas em Curitiba, com linhas para todos os bolsos: <strong>Redmi, Redmi Note, Poco e Mi</strong>. Com tanto aparelho em uso, o <strong>conserto de Xiaomi</strong> virou rotina em assistência técnica: tela quebrada depois de uma queda, bateria que já não aguenta o dia, conector de carga falhando e câmera com problema são os defeitos que mais aparecem.</p>
+      <p>Cada modelo usa peças próprias, e é aí que o <strong>diagnóstico gratuito</strong> faz diferença: a equipe identifica o defeito real, confirma o modelo exato do aparelho e só então apresenta o orçamento, com as condições de garantia do serviço. Você decide sem compromisso.</p>
+      <h2>Defeitos mais comuns em aparelhos Xiaomi</h2>
+      <ul>
+        <li><strong>Tela quebrada ou sem imagem:</strong> vidro trincado, manchas, listras, touch falhando ou tela preta com o aparelho vibrando e recebendo chamadas.</li>
+        <li><strong>Bateria fraca ou estufada:</strong> autonomia curta, desligamentos inesperados, porcentagem pulando e tampa traseira levantando, sinal de bateria inchada que pede troca imediata.</li>
+        <li><strong>Não carrega ou carrega devagar:</strong> conector de carga desgastado, sujeira acumulada na entrada ou bateria no fim da vida útil.</li>
+        <li><strong>Câmera com defeito:</strong> imagem embaçada, foco que não firma, manchas na foto ou câmera que não abre após queda.</li>
+        <li><strong>Botões e áudio:</strong> botão de ligar ou de volume sem resposta, alto-falante baixo, microfone falhando em chamadas.</li>
+        <li><strong>Aparelho que não liga:</strong> pode envolver bateria, conector ou placa, e passa por avaliação específica, inclusive após contato com água.</li>
+      </ul>
+      <h2>Como funciona o reparo na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o atendimento começa com testes na sua frente: tela, touch, carregamento, bateria, câmeras, áudio e botões. Com o diagnóstico fechado, você recebe o orçamento e autoriza o serviço conhecendo a garantia. Para agilizar, chame antes no WhatsApp informando o modelo exato, como Redmi Note 12, Redmi 13C ou Poco X6, para a loja confirmar a disponibilidade da peça.</p>
+      <p>Além de Xiaomi, atendemos <strong>iPhone, Samsung, Motorola e Realme</strong>. Se na sua casa há aparelhos de marcas diferentes, dá para resolver tudo nas mesmas lojas, com o mesmo padrão de atendimento.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <h2>Depois do conserto: cuide bem do seu Xiaomi</h2>
+      <p>Película de vidro bem aplicada, capinha com bordas elevadas e carregador de qualidade prolongam a vida do aparelho e evitam repetir o reparo. Na própria loja você encontra acessórios e já sai com a película aplicada. E mantenha o backup das fotos e conversas em dia, como precaução para qualquer imprevisto.</p>
+      <p>Seu Xiaomi apresentou defeito? Chame a SUNCELL no WhatsApp, informe o modelo e conte o que aconteceu. A gente orienta você sobre a melhor unidade e os próximos passos para deixar o aparelho como novo.</p>
+    `
   }
 };
