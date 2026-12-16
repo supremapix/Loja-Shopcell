@@ -51,7 +51,7 @@ export default function BlogPostPage() {
         title={`${post.title} | Blog SUNCELL Curitiba`}
         description={post.metaDescription}
         canonical={`https://www.xiaomishopcell.com/blog/${post.slug}`}
-        ogImage={post.image}
+        ogImage={post.image.endsWith('.svg') ? 'https://www.xiaomishopcell.com/og-suncell.jpg' : post.image}
         ogType="article"
       />
 

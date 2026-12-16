@@ -153,8 +153,9 @@ const pages: PrerenderPage[] = [
     canonical: `https://www.xiaomishopcell.com/blog/${post.slug}`,
     keywords: post.tags.join(', '),
     ogType: 'article',
-    ogImage: post.image,
-    ...(new URL(post.image, "https://www.xiaomishopcell.com").pathname === "/images/suncell-assistencia-banner.webp"
+    // WhatsApp nao exibe og:image em SVG: capas SVG usam o OG JPG oficial 1200x630
+    ogImage: post.image.endsWith('.svg') ? 'https://www.xiaomishopcell.com/og-suncell.jpg' : post.image,
+    ...(post.image.endsWith('.svg') ? { imageWidth: 1200, imageHeight: 630 } : new URL(post.image, "https://www.xiaomishopcell.com").pathname === "/images/suncell-assistencia-banner.webp"
       ? { imageWidth: 1536, imageHeight: 1024 } : {})
   })),
   {
