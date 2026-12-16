@@ -246,4 +246,92 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>Seu Xiaomi apresentou defeito? Chame a SUNCELL no WhatsApp, informe o modelo e conte o que aconteceu. A gente orienta você sobre a melhor unidade e os próximos passos para deixar o aparelho como novo.</p>
     `
   }
+  ,
+  "conserto-de-samsung-em-curitiba": {
+    slug: "conserto-de-samsung-em-curitiba",
+    title: "Conserto de Samsung em Curitiba: Tela, Bateria e Conector de Carga",
+    metaDescription: "Samsung Galaxy com tela quebrada, bateria fraca ou sem carregar em Curitiba? Veja os reparos mais procurados e onde consertar com diagnóstico gratuito na SUNCELL, no Guaíra e no Alto Boqueirão.",
+    category: "Assistência Técnica",
+    date: "16 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-conserto-de-samsung-curitiba.svg",
+    summary: "Guia completo sobre conserto de Samsung em Curitiba: linhas Galaxy A, Galaxy S, Galaxy M e Galaxy Z, troca de tela e bateria, conector de carga, câmera e placa, com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Conserto de Samsung", "Assistência Samsung Curitiba", "Galaxy A", "Troca de Tela Samsung"],
+    faq: [
+      { question: "Onde consertar Samsung em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Vocês consertam Galaxy A, Galaxy S e Galaxy M?", answer: "Sim. Atendemos as principais linhas Samsung, incluindo Galaxy A, Galaxy S, Galaxy M e modelos dobráveis da linha Galaxy Z, além de iPhone, Xiaomi, Motorola e Realme. Informe o modelo exato pelo WhatsApp para confirmarmos a peça." },
+      { question: "Meu Samsung não carrega. O que pode ser?", answer: "As causas mais comuns são conector de carga desgastado ou com sujeira, cabo ou carregador com defeito e bateria no fim da vida útil. No diagnóstico gratuito a equipe testa cada possibilidade antes de indicar o reparo." },
+      { question: "A troca de tela ou bateria apaga meus dados?", answer: "Não. Esses reparos não apagam fotos, conversas e aplicativos. Ainda assim, manter o backup atualizado é sempre recomendado antes de qualquer serviço." },
+      { question: "Preciso agendar o conserto do Samsung?", answer: "Não é obrigatório, mas chamar antes no WhatsApp com o modelo e o defeito agiliza o atendimento: a loja confirma a disponibilidade da peça e indica a unidade mais prática para você." }
+    ],
+    contentHtml: `
+      <h2>Conserto de Samsung em Curitiba: reparo certo para cada linha Galaxy</h2>
+      <p>A Samsung está entre as marcas mais usadas em Curitiba, com aparelhos para todos os perfis: <strong>Galaxy A</strong> no dia a dia, <strong>Galaxy S</strong> nos modelos premium, <strong>Galaxy M</strong> com bateria grande e os dobráveis da linha <strong>Galaxy Z</strong>. Com tanto aparelho em uso, o <strong>conserto de Samsung</strong> é rotina em assistência técnica: tela quebrada depois de uma queda, bateria que já não aguenta o dia, conector de carga falhando e câmera com problema são os defeitos que mais aparecem.</p>
+      <p>Cada modelo usa peças próprias, e é aí que o <strong>diagnóstico gratuito</strong> faz diferença: a equipe identifica o defeito real, confirma o modelo exato do aparelho e só então apresenta o orçamento, com as condições de garantia do serviço. Você decide sem compromisso.</p>
+      <h2>Defeitos mais comuns em aparelhos Samsung</h2>
+      <ul>
+        <li><strong>Tela quebrada ou sem imagem:</strong> vidro trincado, manchas, listras, touch falhando ou tela preta com o aparelho vibrando e recebendo chamadas. Nos modelos com tela AMOLED, uma queda pode danificar o display mesmo com o vidro aparentemente inteiro.</li>
+        <li><strong>Bateria fraca ou estufada:</strong> autonomia curta, desligamentos inesperados, porcentagem pulando e tampa traseira levantando, sinal de bateria inchada que pede troca imediata.</li>
+        <li><strong>Não carrega ou carrega devagar:</strong> conector de carga desgastado, sujeira acumulada na entrada USB-C ou bateria no fim da vida útil.</li>
+        <li><strong>Câmera com defeito:</strong> imagem embaçada, foco que não firma, manchas na foto ou câmera que não abre após queda.</li>
+        <li><strong>Botões e áudio:</strong> botão de ligar ou de volume sem resposta, alto-falante baixo, microfone falhando em chamadas.</li>
+        <li><strong>Aparelho que não liga:</strong> pode envolver bateria, conector ou placa, e passa por avaliação específica, inclusive após contato com água.</li>
+      </ul>
+      <h2>Como funciona o reparo na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o atendimento começa com testes na sua frente: tela, touch, carregamento, bateria, câmeras, áudio e botões. Com o diagnóstico fechado, você recebe o orçamento e autoriza o serviço conhecendo a garantia. Para agilizar, chame antes no WhatsApp informando o modelo exato, como Galaxy A15, Galaxy A35, Galaxy S23 ou Galaxy M35, para a loja confirmar a disponibilidade da peça.</p>
+      <p>Além de Samsung, atendemos <strong>iPhone, Xiaomi, Motorola e Realme</strong>. Se na sua casa há aparelhos de marcas diferentes, dá para resolver tudo nas mesmas lojas, com o mesmo padrão de atendimento.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <h2>Depois do conserto: cuide bem do seu Samsung</h2>
+      <p>Película de vidro bem aplicada, capinha com bordas elevadas e carregador de qualidade prolongam a vida do aparelho e evitam repetir o reparo. Na própria loja você encontra acessórios e já sai com a película aplicada. E mantenha o backup das fotos e conversas em dia, como precaução para qualquer imprevisto.</p>
+      <p>Seu Samsung apresentou defeito? Chame a SUNCELL no WhatsApp, informe o modelo e conte o que aconteceu. A gente orienta você sobre a melhor unidade e os próximos passos para deixar o aparelho como novo.</p>
+    `
+  },
+  "conector-de-carga-de-celular-em-curitiba": {
+    slug: "conector-de-carga-de-celular-em-curitiba",
+    title: "Celular Não Carrega em Curitiba: Troca do Conector de Carga",
+    metaDescription: "Celular que só carrega em certa posição, carrega devagar ou não carrega em Curitiba? Veja as causas, quando trocar o conector de carga e onde fazer com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "16 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-conector-de-carga-celular-curitiba.svg",
+    summary: "Guia completo sobre conector de carga de celular em Curitiba: sinais de conector desgastado, diferença entre sujeira, cabo, bateria e placa, como funciona a troca e onde fazer nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Conector de Carga", "Celular Não Carrega", "Assistência Técnica Curitiba", "Conserto de Celular"],
+    faq: [
+      { question: "Onde trocar o conector de carga do celular em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Celular só carrega em certa posição. É o conector?", answer: "Na maioria dos casos, sim: conector desgastado, com folga ou com sujeira acumulada faz o cabo falhar conforme a posição. No diagnóstico gratuito a equipe testa cabo, carregador, conector e bateria para confirmar a causa antes do reparo." },
+      { question: "Limpar o conector resolve ou precisa trocar?", answer: "Depende. Se o problema for apenas sujeira e fiapos acumulados, a limpeza técnica pode resolver. Se os contatos estão desgastados, tortos ou oxidados, a troca do conector é a solução definitiva. Evite enfiar objetos metálicos na entrada, pois isso danifica os contatos." },
+      { question: "Vocês trocam conector de iPhone, Xiaomi e Samsung?", answer: "Sim, atendemos as principais marcas, incluindo iPhone, Xiaomi, Samsung, Motorola e Realme, com conectores USB-C e Lightning conforme o modelo. Informe o modelo exato pelo WhatsApp para confirmarmos a peça." },
+      { question: "A troca do conector apaga meus dados?", answer: "Não. A substituição do conector de carga não apaga fotos, conversas e aplicativos. Ainda assim, manter o backup atualizado é sempre recomendado antes de qualquer reparo." }
+    ],
+    contentHtml: `
+      <h2>Celular não carrega: o conector é o suspeito número um</h2>
+      <p>Poucos defeitos irritam tanto quanto o <strong>celular que não carrega</strong>: você conecta o cabo, nada acontece, e o aparelho vai ficando sem bateria bem na hora em que mais precisa dele. Em Curitiba, a <strong>troca do conector de carga</strong> está entre os reparos mais procurados em assistência técnica, porque o conector é a peça que mais sofre desgaste no uso diário: são centenas de encaixes de cabo por ano, poeira e fiapos do bolso e, às vezes, o cabo puxado de lado enquanto o aparelho carrega.</p>
+      <p>Antes de trocar qualquer peça, porém, é preciso confirmar a causa. Um celular que não carrega pode ter problema no <strong>cabo</strong>, no <strong>carregador</strong>, no <strong>conector</strong>, na <strong>bateria</strong> ou, em casos menos comuns, na <strong>placa</strong>. É para isso que serve o <strong>diagnóstico gratuito</strong>: testar cada possibilidade e indicar só o reparo necessário.</p>
+      <h2>Sinais de conector de carga desgastado</h2>
+      <ul>
+        <li><strong>Só carrega em certa posição</strong>, segurando o cabo ou apoiando o aparelho de um jeito específico.</li>
+        <li><strong>Cabo folgado</strong>, que não firma na entrada e sai com qualquer movimento.</li>
+        <li><strong>Carregamento muito lento</strong> ou que interrompe sozinho depois de alguns minutos.</li>
+        <li><strong>Aparelho não reconhece o carregador</strong>, mesmo com cabo e fonte funcionando em outro celular.</li>
+        <li><strong>Aviso de umidade ou sujeira</strong> na porta de carga que não desaparece.</li>
+        <li><strong>Computador não reconhece o aparelho</strong> pelo cabo, embora a carga até funcione.</li>
+      </ul>
+      <h2>Sujeira, desgaste ou oxidação: cada causa tem uma solução</h2>
+      <p>Se o problema for apenas <strong>sujeira e fiapos acumulados</strong> dentro da entrada, uma limpeza técnica feita com as ferramentas certas pode devolver o encaixe firme do cabo. Já quando os <strong>contatos estão desgastados, tortos ou oxidados</strong>, por uso intenso ou contato com água, a solução definitiva é a <strong>troca do conector</strong>. Evite tentar limpar por conta própria com agulha, palito de metal ou outros objetos pontiagudos: um deslize pode entortar os contatos e transformar um problema simples em reparo maior.</p>
+      <p>Também vale testar o básico antes de sair de casa: outro cabo, outro carregador e outra tomada. Se com acessórios diferentes o comportamento continua igual, a chance de o defeito estar no aparelho é alta, e aí a avaliação em assistência técnica é o caminho.</p>
+      <h2>Como funciona a troca do conector na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, a equipe testa o carregamento com acessórios próprios, examina a entrada de carga, confere a saúde da bateria e descarta defeito de placa. Com o diagnóstico fechado, você recebe o orçamento e as condições de garantia antes de autorizar o serviço. Atendemos conectores <strong>USB-C e Lightning</strong> das principais marcas, incluindo <strong>iPhone, Xiaomi, Samsung, Motorola e Realme</strong>. Como cada modelo usa uma peça específica, chame no WhatsApp informando o modelo exato do aparelho para confirmarmos a disponibilidade.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <h2>Depois da troca: hábitos que protegem o conector novo</h2>
+      <p>Encaixe o cabo sem forçar, evite usar o celular com o cabo tensionado de lado, prefira cabos e carregadores de qualidade e mantenha a entrada de carga longe de poeira e umidade. Com esses cuidados simples, o conector novo dura muito mais.</p>
+      <p>Seu celular parou de carregar ou só carrega em certa posição? Chame a SUNCELL no WhatsApp, informe o modelo e conte os sintomas. A gente orienta você sobre a melhor unidade e os próximos passos para voltar a carregar sem sofrimento.</p>
+    `
+  }
+
 };
