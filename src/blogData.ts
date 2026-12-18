@@ -333,5 +333,93 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>Seu celular parou de carregar ou só carrega em certa posição? Chame a SUNCELL no WhatsApp, informe o modelo e conte os sintomas. A gente orienta você sobre a melhor unidade e os próximos passos para voltar a carregar sem sofrimento.</p>
     `
   }
+  ,
+  "celular-molhado-caiu-na-agua-em-curitiba": {
+    slug: "celular-molhado-caiu-na-agua-em-curitiba",
+    title: "Celular Caiu na Água em Curitiba: O Que Fazer e Onde Consertar",
+    metaDescription: "Celular caiu na água, na piscina ou no vaso em Curitiba? Veja o que fazer nas primeiras horas, por que o arroz não resolve e onde fazer a desoxidação com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "18 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-celular-molhado-curitiba.svg",
+    summary: "Guia completo sobre celular molhado em Curitiba: primeiros socorros certos, erros que pioram o dano, como funciona a desoxidação e a avaliação de placa, tela e bateria nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Celular Molhado", "Celular Caiu na Água", "Desoxidação de Celular", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde consertar celular que caiu na água em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito. Quanto mais rápido o aparelho chegar, maiores as chances de recuperação." },
+      { question: "Colocar o celular no arroz resolve?", answer: "Não. O arroz absorve só a umidade superficial e não remove a água nem a oxidação de dentro do aparelho. Enquanto o celular fica no arroz, a corrosão avança na placa. O correto é desligar o aparelho, não carregar e levar o quanto antes para a desoxidação em assistência técnica." },
+      { question: "Posso ligar ou carregar o celular depois que ele molhou?", answer: "Não. Ligar ou conectar o carregador com água dentro do aparelho pode causar curto-circuito e queimar componentes da placa. Mantenha o celular desligado até a avaliação técnica." },
+      { question: "Celular molhado tem conserto?", answer: "Na maioria dos casos, sim, principalmente quando o aparelho chega rápido para a desoxidação. O diagnóstico gratuito avalia placa, tela, bateria, conector e câmeras, e você só autoriza o reparo conhecendo o orçamento e a garantia." },
+      { question: "Meu celular é resistente à água. Preciso me preocupar?", answer: "Sim. A vedação perde eficiência com o tempo, quedas e trocas de tela, e a resistência não cobre água salgada, vapor ou produtos químicos. Se o aparelho apresentar qualquer sintoma depois de molhar, vale a avaliação." }
+    ],
+    contentHtml: `
+      <h2>Celular caiu na água: as primeiras horas decidem o conserto</h2>
+      <p>Piscina, vaso sanitário, pia, chuva forte no caminho do trabalho: o <strong>celular molhado</strong> é um dos acidentes mais comuns em Curitiba, e também um dos que mais dependem de rapidez. A água que entra no aparelho começa a oxidar a placa e os conectores em poucas horas, e é essa <strong>oxidação</strong>, e não a água em si, que costuma condenar o celular. Por isso, o que você faz nas primeiras horas faz toda a diferença entre um reparo simples e um prejuízo maior.</p>
+      <p>A boa notícia: na maioria dos casos, o aparelho tem conserto, principalmente quando chega rápido à assistência para a <strong>desoxidação</strong>. Neste guia você vê os primeiros socorros certos, os erros que pioram o dano e como funciona a recuperação na <strong>SUNCELL</strong>.</p>
+      <h2>O que fazer imediatamente quando o celular molha</h2>
+      <ul>
+        <li><strong>Desligue o aparelho na hora</strong> e não tente ligar para testar.</li>
+        <li><strong>Não conecte o carregador</strong>: com água dentro, o carregador pode causar curto-circuito na placa.</li>
+        <li><strong>Retire capinha, chip e cartão de memória</strong>, se o modelo permitir, e seque o exterior com um pano macio.</li>
+        <li><strong>Não use secador de cabelo nem calor</strong>: o calor empurra a umidade para dentro e pode danificar tela e bateria.</li>
+        <li><strong>Não aperte botões repetidamente</strong> e não sacuda o aparelho tentando tirar a água.</li>
+        <li><strong>Leve o quanto antes à assistência técnica</strong> para a desoxidação, de preferência no mesmo dia.</li>
+      </ul>
+      <h2>Por que o arroz não resolve</h2>
+      <p>O truque do arroz é famoso, mas não funciona como conserto: ele absorve apenas a umidade da superfície e <strong>não remove a água de dentro do aparelho nem interrompe a oxidação</strong> da placa, dos conectores e da bateria. Pior: enquanto o celular passa um ou dois dias no arroz, a corrosão avança em silêncio, e sintomas como tela manchada, câmera embaçada e falhas de carregamento aparecem depois. O arroz, no máximo, adia o problema. A solução real é abrir o aparelho, desconectar a bateria e fazer a <strong>limpeza química e a desoxidação</strong> com equipamentos próprios.</p>
+      <h2>Como funciona a recuperação do celular molhado na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o aparelho molhado passa por abertura técnica, desconexão da bateria, desoxidação completa da placa e dos conectores e testes de todos os componentes: <strong>tela, touch, bateria, conector de carga, câmeras, áudio e botões</strong>. Com o diagnóstico fechado, você recebe o orçamento e as condições de garantia antes de autorizar qualquer reparo. Se alguma peça foi danificada pela água, como tela ou bateria, a troca é indicada com transparência, sem empurrar serviço desnecessário.</p>
+      <p>Atendemos as principais marcas, incluindo <strong>iPhone, Xiaomi, Samsung, Motorola e Realme</strong>. E um cuidado importante: mesmo que o seu celular volte a ligar sozinho depois de secar, a oxidação pode continuar por dentro. Se ele molhou de verdade, a avaliação preventiva evita a falha semanas depois, justamente quando você já nem lembra do acidente.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Em caso de celular molhado, não espere o sintoma aparecer: chame no WhatsApp, conte o que aconteceu e traga o aparelho desligado.</p>
+      <h2>Como evitar o próximo acidente com água</h2>
+      <p>Capinha com boa vedação, cuidado redobrado perto de piscina e pia, nada de celular no bolso de trás perto do vaso e backup sempre atualizado: se o pior acontecer, pelo menos suas fotos e conversas estão a salvo. E lembre que a resistência à água dos modelos mais novos diminui com o tempo e com qualquer troca de tela.</p>
+      <p>Seu celular caiu na água? Desligue agora, não carregue e chame a SUNCELL no WhatsApp. A gente orienta você sobre a unidade mais rápida e começa a desoxidação para dar ao seu aparelho a melhor chance de recuperação.</p>
+    `
+  },
+  "troca-de-camera-de-celular-em-curitiba": {
+    slug: "troca-de-camera-de-celular-em-curitiba",
+    title: "Troca de Câmera de Celular em Curitiba: Fotos Embaçadas, Foco e Manchas",
+    metaDescription: "Câmera do celular embaçada, com manchas, sem foco ou que não abre em Curitiba? Veja as causas, quando limpar, trocar a lente ou o módulo e onde fazer com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "18 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-troca-de-camera-celular-curitiba.svg",
+    summary: "Guia completo sobre troca de câmera de celular em Curitiba: fotos embaçadas, manchas, foco falhando, vidro da lente quebrado e câmera que não abre, com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Troca de Câmera de Celular", "Câmera Embaçada", "Assistência Técnica Curitiba", "Conserto de Celular"],
+    faq: [
+      { question: "Onde trocar a câmera do celular em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Foto embaçada é sempre defeito da câmera?", answer: "Não. Pode ser apenas o vidro da lente sujo, riscado ou quebrado, umidade dentro do aparelho ou sujeira no sensor. No diagnóstico gratuito a equipe identifica se resolve com limpeza, troca do vidro da lente ou troca do módulo da câmera." },
+      { question: "Quanto tempo depois de uma queda a câmera pode falhar?", answer: "A falha pode aparecer na hora ou dias depois, quando o conector do módulo se solta por completo ou a oxidação avança. Se a câmera começou a falhar depois de uma queda, vale avaliar mesmo que o restante do aparelho pareça normal." },
+      { question: "Vocês trocam câmera de iPhone, Xiaomi e Samsung?", answer: "Sim, atendemos as principais marcas, incluindo iPhone, Xiaomi, Samsung, Motorola e Realme, nas câmeras traseiras e na câmera frontal de selfie. Informe o modelo exato pelo WhatsApp para confirmarmos a peça." },
+      { question: "A troca da câmera apaga minhas fotos?", answer: "Não. A substituição do módulo da câmera não apaga fotos, conversas e aplicativos, que ficam na memória do aparelho. Ainda assim, manter o backup atualizado é sempre recomendado." }
+    ],
+    contentHtml: `
+      <h2>Câmera do celular com defeito: nem sempre é o módulo</h2>
+      <p>A câmera virou a função mais usada do celular, e também uma das que mais sofrem com quedas. <strong>Foto embaçada, manchas escuras nas imagens, foco que não firma, vidro da lente trincado e câmera que simplesmente não abre</strong> estão entre os defeitos mais atendidos em Curitiba. A boa notícia é que nem todo problema de imagem pede a <strong>troca da câmera</strong>: às vezes é só o vidro externo da lente, sujeira ou umidade. É o <strong>diagnóstico gratuito</strong> que separa uma coisa da outra.</p>
+      <p>Neste guia você entende os sintomas mais comuns, o que cada um costuma significar e como funciona o reparo na <strong>SUNCELL</strong>, para as câmeras traseiras e também para a câmera frontal de selfie.</p>
+      <h2>Sintomas e causas mais comuns</h2>
+      <ul>
+        <li><strong>Fotos embaçadas ou sem foco:</strong> mecanismo de foco travado após queda, sujeira interna ou módulo deslocado.</li>
+        <li><strong>Manchas escuras ou pontos nas fotos:</strong> poeira ou sujeira sobre o sensor, comum quando o vidro da lente quebra e deixa o interior exposto.</li>
+        <li><strong>Vidro da lente quebrado ou riscado:</strong> além de prejudicar a imagem, expõe o módulo à poeira e à umidade; a troca do vidro protege a câmera.</li>
+        <li><strong>Câmera não abre ou fecha sozinha:</strong> pode ser conector solto após queda, defeito no módulo ou, em alguns casos, falha de software, que o diagnóstico também verifica.</li>
+        <li><strong>Imagem tremendo ou fazendo barulho ao focar:</strong> sinal clássico de dano no estabilizador óptico, frequente depois de quedas e vibração intensa, como no suporte de moto.</li>
+        <li><strong>Câmera frontal ruim:</strong> selfie embaçada e desbloqueio facial falhando, com troca do módulo frontal como solução.</li>
+      </ul>
+      <h2>Limpeza, vidro da lente ou troca do módulo: como decidir</h2>
+      <p>Se o problema estiver só no <strong>vidro externo da lente</strong>, a troca dele resolve sem mexer no módulo, desde que o sensor não tenha sido contaminado. <strong>Sujeira e umidade leves</strong> podem ser resolvidas com limpeza técnica na abertura do aparelho. Já quando o <strong>foco, o estabilizador ou o sensor</strong> estão danificados, a solução é a <strong>troca do módulo da câmera</strong> por um compatível com o modelo exato do aparelho. Em todos os casos, o orçamento e a garantia são apresentados antes de você autorizar o serviço.</p>
+      <p>Evite soluções caseiras: abrir o aparelho sem ferramenta adequada, soprar ar comprimido na lente ou passar produtos de limpeza no vidro costuma piorar o quadro e pode condenar um módulo que ainda tinha salvação.</p>
+      <h2>Como funciona a troca de câmera na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, a equipe testa as câmeras traseiras e frontal, confere foco, estabilização e flash, examina o vidro da lente e verifica se houve entrada de poeira ou umidade. Com o diagnóstico fechado, você decide com o orçamento em mãos. Atendemos <strong>iPhone, Xiaomi, Samsung, Motorola e Realme</strong>; como cada modelo usa um módulo específico, chame no WhatsApp informando o modelo exato para confirmarmos a disponibilidade da peça.</p>
+      <p>Depois da troca, proteja o investimento: capinha com borda elevada ao redor das câmeras e película própria para a lente evitam a repetição do problema nas próximas quedas.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>A câmera do seu celular está embaçada, com manchas ou sem foco? Chame a SUNCELL no WhatsApp, informe o modelo e conte o que aconteceu. A gente orienta você sobre a melhor unidade e os próximos passos para voltar a fotografar com nitidez.</p>
+    `
+  }
 
 };
