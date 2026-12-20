@@ -421,5 +421,88 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>A câmera do seu celular está embaçada, com manchas ou sem foco? Chame a SUNCELL no WhatsApp, informe o modelo e conte o que aconteceu. A gente orienta você sobre a melhor unidade e os próximos passos para voltar a fotografar com nitidez.</p>
     `
   }
+  ,
+  "conserto-de-motorola-em-curitiba": {
+    slug: "conserto-de-motorola-em-curitiba",
+    title: "Conserto de Motorola em Curitiba: Tela, Bateria e Placa com Diagnóstico Gratuito",
+    metaDescription: "Motorola Moto G, Moto E ou Edge com tela quebrada, bateria viciada ou que não liga em Curitiba? Veja os defeitos mais comuns e onde consertar com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "20 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-conserto-de-motorola-curitiba.svg",
+    summary: "Guia completo sobre conserto de Motorola em Curitiba: tela, bateria, conector de carga, câmera e placa das linhas Moto G, Moto E e Edge, com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Conserto de Motorola", "Moto G", "Assistência Técnica Curitiba", "Conserto de Celular"],
+    faq: [
+      { question: "Onde consertar Motorola em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Vocês consertam quais modelos de Motorola?", answer: "Atendemos as linhas Moto G, Moto E, Moto Edge e modelos mais antigos da marca. Informe o modelo exato pelo WhatsApp para confirmarmos a disponibilidade da peça antes de você sair de casa." },
+      { question: "Motorola que não liga tem conserto?", answer: "Na maioria dos casos, sim. Pode ser bateria, conector de carga, botão power ou falha de placa. O diagnóstico gratuito identifica a causa e você só autoriza o reparo conhecendo o orçamento e a garantia." },
+      { question: "A troca de tela do Motorola apaga meus dados?", answer: "Não. A troca da tela ou da bateria não apaga fotos, conversas e aplicativos, que ficam na memória do aparelho. Mesmo assim, manter o backup atualizado é sempre recomendado." },
+      { question: "Quanto custa consertar um Motorola?", answer: "O valor depende do modelo e do defeito, por isso o diagnóstico é gratuito: a equipe avalia o aparelho, confirma a peça necessária e apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Motorola é uma das marcas mais consertadas em Curitiba</h2>
+      <p>As linhas <strong>Moto G, Moto E e Moto Edge</strong> estão entre os celulares mais usados no Brasil, e também entre os que mais passam pela bancada: <strong>tela quebrada, bateria que não dura, conector de carga com folga e aparelho que não liga</strong> lideram os atendimentos. A boa notícia é que o <strong>conserto de Motorola</strong> costuma ser viável e compensa bem mais do que trocar de aparelho, desde que o diagnóstico seja honesto.</p>
+      <p>Neste guia você vê os defeitos mais comuns por linha, o que cada sintoma costuma significar e como funciona o reparo na <strong>SUNCELL</strong>.</p>
+      <h2>Defeitos mais comuns por linha Motorola</h2>
+      <ul>
+        <li><strong>Moto G:</strong> troca de tela após quedas, bateria inchada ou viciada depois de 2 a 3 anos de uso e conector de carga com mau contato.</li>
+        <li><strong>Moto E:</strong> tela e touch falhando, bateria que descarrega rápido e aparelho lento por desgaste de uso intenso.</li>
+        <li><strong>Moto Edge:</strong> tela curva trincada, câmera com foco falhando e bateria com perda de autonomia.</li>
+        <li><strong>Modelos mais antigos:</strong> botão power afundado, alto-falante baixo e falhas de carregamento, geralmente resolvidas com troca do componente.</li>
+      </ul>
+      <h2>Troca de tela, bateria ou placa: como o diagnóstico decide</h2>
+      <p>Nem todo Motorola que apaga precisa de placa nova, e nem toda tela trincada pede o módulo completo. No <strong>diagnóstico gratuito</strong>, a equipe testa <strong>tela, touch, bateria, conector de carga, câmeras, áudio e botões</strong>, verifica se houve entrada de umidade e só então indica o reparo exato, com orçamento e garantia apresentados antes da sua autorização.</p>
+      <p>Evite abrir o aparelho em casa: os modelos atuais têm bateria colada e cabos delicados, e uma tentativa caseira pode transformar um reparo simples em dano de placa. Se o aparelho molhou, desligue, não carregue e traga o quanto antes para a desoxidação.</p>
+      <h2>Como funciona o conserto de Motorola na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o atendimento começa pela avaliação completa e gratuita. Como cada modelo usa peças específicas, chame no WhatsApp informando o modelo exato, como Moto G54 ou Moto Edge 40, para confirmarmos a disponibilidade da peça. Com o reparo autorizado, o aparelho passa pelos testes finais de todas as funções antes da entrega.</p>
+      <p>Depois do conserto, proteja o investimento: capinha reforçada e película de vidro custam pouco perto de uma segunda troca de tela.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>Seu Motorola quebrou, parou de carregar ou a bateria não dura mais? Chame a SUNCELL no WhatsApp, informe o modelo e conte o que aconteceu. A gente confirma a peça, orienta sobre a melhor unidade e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  },
+  "troca-de-tela-de-iphone-em-curitiba": {
+    slug: "troca-de-tela-de-iphone-em-curitiba",
+    title: "Troca de Tela de iPhone em Curitiba: Trincada, Sem Touch ou com Manchas",
+    metaDescription: "Tela do iPhone trincada, sem touch, com manchas ou linhas em Curitiba? Veja quando trocar só o vidro ou o display completo e onde fazer com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "20 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-troca-de-tela-de-iphone-curitiba.svg",
+    summary: "Guia completo sobre troca de tela de iPhone em Curitiba: vidro trincado, touch falhando, manchas e linhas no display, diferença entre vidro e display completo e diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Troca de Tela de iPhone", "Tela de iPhone Trincada", "Assistência Técnica Curitiba", "Conserto de iPhone"],
+    faq: [
+      { question: "Onde trocar a tela do iPhone em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Dá para trocar só o vidro do iPhone?", answer: "Depende do dano. Se só o vidro trincou e o display e o touch funcionam perfeitamente, em alguns modelos a troca só do vidro é possível. Se há manchas, linhas, falhas de touch ou pontos sem imagem, o correto é trocar o display completo. O diagnóstico gratuito confirma qual é o seu caso." },
+      { question: "A troca de tela do iPhone apaga meus dados?", answer: "Não. Fotos, conversas, aplicativos e o Face ID ficam na memória e nos componentes do aparelho, não na tela. Ainda assim, manter o backup no iCloud atualizado é sempre recomendado antes de qualquer reparo." },
+      { question: "Posso continuar usando o iPhone com a tela trincada?", answer: "Não é o ideal. O trinco tende a se espalhar, pode machucar o dedo, deixa poeira e umidade entrarem no aparelho e, com o tempo, danifica o display e o touch, encarecendo o reparo. Trocar cedo costuma sair mais em conta." },
+      { question: "Vocês trocam tela de quais modelos de iPhone?", answer: "Atendemos desde modelos mais antigos até as linhas mais recentes do iPhone. Informe o modelo exato pelo WhatsApp para confirmarmos a disponibilidade da tela antes de você sair de casa." }
+    ],
+    contentHtml: `
+      <h2>Tela de iPhone trincada: trocar cedo sai mais em conta</h2>
+      <p>A <strong>troca de tela de iPhone</strong> é o conserto mais procurado em Curitiba, e também o que mais sofre com adiamento. Muita gente continua usando o aparelho com o vidro trincado, e o que era só um vidro quebrado vira <strong>display com manchas, linhas coloridas e touch falhando</strong>, um reparo maior e mais caro. Entender a diferença entre vidro e display completo ajuda a decidir na hora certa.</p>
+      <p>Neste guia você vê os sintomas de cada tipo de dano, quando dá para trocar só o vidro e como funciona o reparo na <strong>SUNCELL</strong>.</p>
+      <h2>Vidro trincado ou display danificado? Os sintomas</h2>
+      <ul>
+        <li><strong>Só o vidro trincou, imagem e touch perfeitos:</strong> dano externo; em alguns modelos, a troca só do vidro resolve.</li>
+        <li><strong>Manchas pretas ou coloridas na imagem:</strong> display interno danificado, pede a troca do display completo.</li>
+        <li><strong>Linhas verticais ou tela piscando:</strong> dano no display ou no cabo interno após a queda.</li>
+        <li><strong>Touch falhando, toques fantasmas ou áreas mortas:</strong> camada de toque comprometida, geralmente resolvida com o display completo.</li>
+        <li><strong>Tela totalmente preta, mas o iPhone vibra e toca:</strong> display apagado; o diagnóstico confirma se é a tela ou outro componente.</li>
+      </ul>
+      <h2>Por que não vale a pena adiar a troca</h2>
+      <p>Além do risco de corte nos dedos, o vidro trincado abre caminho para <strong>poeira e umidade dentro do aparelho</strong>, que oxidam conectores e podem atingir placa, câmera e bateria. E cada nova queda sobre uma tela já fragilizada aumenta a chance de o display interno quebrar de vez. Trocar no primeiro dano mantém o reparo no menor nível possível.</p>
+      <h2>Como funciona a troca de tela de iPhone na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o iPhone passa por testes de imagem, touch em toda a superfície, brilho e sensores antes e depois da troca. O <strong>diagnóstico é gratuito</strong> e o orçamento, com as condições de garantia, é apresentado antes de você autorizar o serviço. Como cada modelo usa uma tela específica, chame no WhatsApp informando o modelo exato, como iPhone 11, 12, 13 ou 14, para confirmarmos a disponibilidade.</p>
+      <p>Depois da troca, proteja a tela nova: película de vidro e capinha com bordas elevadas absorvem a maior parte das quedas do dia a dia e evitam repetir o prejuízo.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>A tela do seu iPhone trincou ou o touch começou a falhar? Chame a SUNCELL no WhatsApp, informe o modelo e conte o que aconteceu. A gente confirma a disponibilidade da tela e orienta você sobre a unidade mais rápida para o reparo.</p>
+    `
+  }
 
 };
