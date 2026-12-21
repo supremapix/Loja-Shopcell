@@ -504,5 +504,93 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>A tela do seu iPhone trincou ou o touch começou a falhar? Chame a SUNCELL no WhatsApp, informe o modelo e conte o que aconteceu. A gente confirma a disponibilidade da tela e orienta você sobre a unidade mais rápida para o reparo.</p>
     `
   }
+  ,
+  "troca-de-bateria-de-iphone-em-curitiba": {
+    slug: "troca-de-bateria-de-iphone-em-curitiba",
+    title: "Troca de Bateria de iPhone em Curitiba: Sinais de Desgaste e Saúde da Bateria",
+    metaDescription: "Bateria do iPhone descarregando rápido, desligando sozinha ou com saúde abaixo de 80% em Curitiba? Veja os sinais de desgaste e onde trocar com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "21 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-troca-de-bateria-de-iphone-curitiba.svg",
+    summary: "Guia completo sobre troca de bateria de iPhone em Curitiba: como consultar a saúde da bateria, sinais de desgaste, bateria inchada, desligamentos inesperados e diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Troca de Bateria de iPhone", "Saúde da Bateria", "Assistência Técnica Curitiba", "Conserto de iPhone"],
+    faq: [
+      { question: "Onde trocar a bateria do iPhone em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Como sei se a bateria do iPhone precisa ser trocada?", answer: "Consulte Ajustes, Bateria, Saúde da Bateria: abaixo de 80% de capacidade máxima, o próprio sistema indica manutenção. Outros sinais são descarregar muito rápido, desligar com carga aparente, travamentos e bateria inchada levantando a tela." },
+      { question: "A troca de bateria do iPhone apaga meus dados?", answer: "Não. Fotos, conversas e aplicativos ficam na memória do aparelho, não na bateria. Mesmo assim, manter o backup no iCloud atualizado é sempre recomendado antes de qualquer reparo." },
+      { question: "Bateria de iPhone inchada é perigosa?", answer: "Sim. Bateria inchada pode levantar e trincar a tela, danificar componentes internos e não deve ser pressionada nem furada. Desligue o aparelho, evite carregar e leve o quanto antes para a troca segura." },
+      { question: "Quanto custa trocar a bateria do iPhone?", answer: "O valor depende do modelo, por isso o diagnóstico é gratuito: a equipe confirma o estado da bateria e do aparelho, apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Bateria de iPhone não dura para sempre: saiba a hora de trocar</h2>
+      <p>A <strong>troca de bateria de iPhone</strong> é um dos reparos mais procurados em Curitiba, e também um dos mais adiados. Com o tempo, a bateria perde capacidade: o iPhone passa a <strong>descarregar rápido, desligar com carga no visor, travar em tarefas simples</strong> e, nos casos mais graves, inchar e levantar a tela. A boa notícia é que, na maioria das vezes, o aparelho está ótimo: só a bateria chegou ao fim da vida útil.</p>
+      <p>Neste guia você aprende a consultar a <strong>saúde da bateria</strong>, reconhece os sinais de desgaste e entende como funciona a troca na <strong>SUNCELL</strong>.</p>
+      <h2>Como consultar a saúde da bateria do iPhone</h2>
+      <p>No próprio aparelho: abra <strong>Ajustes, toque em Bateria e depois em Saúde da Bateria e Carregamento</strong>. O campo Capacidade Máxima mostra quanto a bateria ainda entrega em relação a quando era nova. Abaixo de <strong>80%</strong>, o iOS costuma exibir o aviso de manutenção, e a diferença no dia a dia já é grande: menos horas de tela, quedas bruscas de porcentagem e desempenho reduzido.</p>
+      <h2>Sinais de que a bateria do iPhone está no fim</h2>
+      <ul>
+        <li><strong>Descarrega muito rápido:</strong> sai de casa com 100% e precisa recarregar antes do fim do dia, mesmo com o mesmo uso de sempre.</li>
+        <li><strong>Desliga sozinho com 20% ou 30% de carga:</strong> a porcentagem mostrada já não corresponde à energia real da bateria.</li>
+        <li><strong>Travamentos e lentidão:</strong> com a bateria degradada, o sistema reduz o desempenho para evitar desligamentos.</li>
+        <li><strong>Esquenta ao carregar ou em uso leve:</strong> sinal de esforço excessivo de uma bateria desgastada.</li>
+        <li><strong>Bateria inchada:</strong> tela levantando nas bordas ou tampa traseira estufada; é o sinal mais urgente de todos.</li>
+      </ul>
+      <h2>Bateria inchada: não espere</h2>
+      <p>Se a tela do iPhone começou a levantar ou aparece uma fresta na lateral, a bateria inchou. <strong>Não pressione a tela de volta, não fure e evite continuar carregando</strong>: o inchaço pode trincar o display, danificar componentes internos e transformar uma troca simples de bateria em um reparo bem maior. Desligue o aparelho e traga para a troca o quanto antes.</p>
+      <h2>Como funciona a troca de bateria de iPhone na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o iPhone passa por testes de carga, consumo e saúde da bateria antes da troca, para confirmar que o problema é mesmo a bateria e não o conector de carga ou a placa. O <strong>diagnóstico é gratuito</strong> e o orçamento, com as condições de garantia, é apresentado antes de você autorizar o serviço. Como cada modelo usa uma bateria específica, chame no WhatsApp informando o modelo exato, como iPhone 11, 12, 13 ou 14, para confirmarmos a disponibilidade.</p>
+      <p>Depois da troca, preserve a bateria nova: evite deixar o iPhone no sol ou dentro do carro quente, não use o aparelho intensamente enquanto carrega e prefira carregadores de boa qualidade.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>A bateria do seu iPhone não dura mais nada ou o aparelho desliga sozinho? Chame a SUNCELL no WhatsApp, informe o modelo e a saúde da bateria mostrada nos Ajustes. A gente confirma a disponibilidade e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  },
+  "celular-travando-e-lento-em-curitiba": {
+    slug: "celular-travando-e-lento-em-curitiba",
+    title: "Celular Travando e Lento em Curitiba: Software, Memória Cheia ou Hardware?",
+    metaDescription: "Celular travando, lento, esquentando ou fechando aplicativos em Curitiba? Veja as causas mais comuns, o que tentar com segurança e quando procurar assistência com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "21 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-celular-travando-lento-curitiba.svg",
+    summary: "Guia completo sobre celular travando e lento em Curitiba: memória cheia, atualização de software, bateria degradada, superaquecimento e falha de hardware, com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Celular Travando", "Celular Lento", "Atualização de Software", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde levar o celular que está travando em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Por que o celular fica lento com o tempo?", answer: "As causas mais comuns são armazenamento quase cheio, sistema e aplicativos desatualizados, bateria degradada reduzindo o desempenho, superaquecimento e, em aparelhos mais antigos, desgaste de hardware. O diagnóstico identifica qual é o seu caso antes de qualquer gasto." },
+      { question: "Formatar o celular resolve a lentidão?", answer: "Resolve quando a causa é software, arquivos acumulados ou algum aplicativo problemático. Mas formatar apaga tudo o que não estiver salvo em backup. Antes de formatar, vale fazer o diagnóstico gratuito: se a causa for bateria ou hardware, a formatação não resolve." },
+      { question: "Celular esquentando muito é normal?", answer: "Esquentar em jogos pesados ou ao carregar é esperado. Esquentar em uso leve, com a bateria drenando rápido, costuma indicar bateria degradada, aplicativo em segundo plano consumindo demais ou problema de hardware, e merece avaliação." },
+      { question: "A assistência consegue salvar meus dados de um celular travando?", answer: "Na maioria dos casos, sim: o diagnóstico avalia o aparelho sem apagar nada. Fotos, conversas e arquivos só são mexidos com a sua autorização, e a equipe orienta sobre backup antes de qualquer procedimento que envolva risco." }
+    ],
+    contentHtml: `
+      <h2>Celular travando nem sempre é celular velho</h2>
+      <p>Pouca coisa irrita mais do que <strong>celular travando, lento, fechando aplicativos sozinho ou demorando para abrir a câmera</strong> bem na hora de usar. Muita gente troca de aparelho achando que ele acabou, quando na verdade a causa costuma ser simples: <strong>memória cheia, sistema desatualizado ou bateria degradada</strong>. Outras vezes é o primeiro sinal de um problema de hardware que, tratado cedo, sai bem mais em conta.</p>
+      <p>Neste guia você vê as causas mais comuns da lentidão, o que dá para verificar com segurança e quando vale procurar a <strong>SUNCELL</strong> para o diagnóstico gratuito.</p>
+      <h2>As causas mais comuns de celular lento e travando</h2>
+      <ul>
+        <li><strong>Armazenamento quase cheio:</strong> com menos de 10% de espaço livre, o sistema perde fôlego e os aplicativos começam a travar e fechar sozinhos.</li>
+        <li><strong>Sistema e aplicativos desatualizados:</strong> atualizações corrigem falhas de desempenho; adiar por meses acumula lentidão e incompatibilidades.</li>
+        <li><strong>Bateria degradada:</strong> iPhone e Android reduzem o desempenho quando a bateria está fraca, para evitar desligamentos inesperados.</li>
+        <li><strong>Aplicativo problemático:</strong> um único app mal otimizado pode consumir memória e bateria em segundo plano e travar o aparelho inteiro.</li>
+        <li><strong>Superaquecimento:</strong> calor constante, de sol, capa grossa ou esforço contínuo, faz o processador reduzir a velocidade para se proteger.</li>
+        <li><strong>Desgaste de hardware:</strong> em aparelhos com anos de uso ou que já caíram e molharam, a lentidão pode vir de memória interna ou placa começando a falhar.</li>
+      </ul>
+      <h2>O que verificar antes de levar para a assistência</h2>
+      <p>Confira o <strong>espaço livre</strong> nas configurações e apague vídeos duplicados e aplicativos que não usa mais. <strong>Atualize o sistema e os aplicativos</strong> pelas lojas oficiais. Reinicie o aparelho, algo que muita gente passa semanas sem fazer. E observe <strong>quando o travamento acontece</strong>: só em um aplicativo, só quando esquenta ou o tempo todo? Essa informação acelera muito o diagnóstico.</p>
+      <p>Evite instalar aplicativos de limpeza ou aceleradores de origem duvidosa: eles costumam consumir mais recursos do que economizam e podem trazer anúncios invasivos e riscos para os seus dados.</p>
+      <h2>Quando a lentidão é sinal de problema maior</h2>
+      <p>Procure avaliação técnica se o celular <strong>trava na tela inicial, reinicia sozinho, esquenta parado, perde carga muito rápido junto com a lentidão</strong> ou se os travamentos começaram depois de uma queda ou de contato com água. Esses sintomas apontam para bateria no fim da vida, oxidação interna ou falha de hardware, situações em que insistir no uso pode agravar o dano e colocar seus dados em risco.</p>
+      <h2>Como funciona o diagnóstico na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o aparelho passa por testes de armazenamento, sistema, bateria, temperatura e hardware. O <strong>diagnóstico é gratuito</strong>: você descobre se o caso se resolve com limpeza e atualização de software, troca de bateria ou reparo de componente, e só autoriza o serviço conhecendo o orçamento e a garantia. Nada é formatado nem apagado sem a sua autorização.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>Seu celular está travando, lento ou esquentando demais? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte quando os travamentos acontecem. A gente orienta os primeiros testes e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  }
 
 };

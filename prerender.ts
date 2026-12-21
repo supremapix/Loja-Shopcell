@@ -410,6 +410,8 @@ fs.writeFileSync(path.join(DIST_PATH, 'llms.txt'), intro + bairrosData.map(local
 - [Troca de câmera de celular em Curitiba](${LOCAL_SITE}/blog/troca-de-camera-de-celular-em-curitiba): fotos embaçadas, manchas, foco falhando e vidro da lente quebrado, com diagnóstico gratuito.
 - [Conserto de Motorola em Curitiba](${LOCAL_SITE}/blog/conserto-de-motorola-em-curitiba): tela, bateria, conector e placa das linhas Moto G, Moto E e Edge, com diagnóstico gratuito.
 - [Troca de tela de iPhone em Curitiba](${LOCAL_SITE}/blog/troca-de-tela-de-iphone-em-curitiba): vidro trincado, touch falhando, manchas e linhas no display, com diagnóstico gratuito.
+- [Troca de bateria de iPhone em Curitiba](${LOCAL_SITE}/blog/troca-de-bateria-de-iphone-em-curitiba): saúde da bateria, sinais de desgaste, bateria inchada e desligamentos, com diagnóstico gratuito.
+- [Celular travando e lento em Curitiba](${LOCAL_SITE}/blog/celular-travando-e-lento-em-curitiba): memória cheia, atualização de software, bateria degradada e hardware, com diagnóstico gratuito.
 - [Blog SUNCELL](${LOCAL_SITE}/blog): guias de compra e assistência técnica de celulares em Curitiba.\n\nConteúdo ampliado: ${LOCAL_SITE}/llms-full.txt\n`);
 fs.writeFileSync(path.join(DIST_PATH, 'llms-full.txt'), intro + bairrosData.map(local => `\n## ${local.nome}\nURL: ${LOCAL_SITE}${localPath(local)}\n${local.introducao}\n${localContext(local)}\n${localFaq(local).map(faq => `\n### ${faq.question}\n${faq.answer}`).join('\n')}`).join('\n'));
 
