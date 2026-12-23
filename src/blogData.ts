@@ -592,5 +592,92 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>Seu celular está travando, lento ou esquentando demais? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte quando os travamentos acontecem. A gente orienta os primeiros testes e faz o diagnóstico gratuito do seu aparelho.</p>
     `
   }
+  ,
+  "celular-nao-carrega-em-curitiba": {
+    slug: "celular-nao-carrega-em-curitiba",
+    title: "Celular Não Carrega em Curitiba: Cabo, Bateria, Placa ou Software?",
+    metaDescription: "Celular não carrega, carrega lento, só carrega em uma posição ou parou de carregar em Curitiba? Veja as causas além do conector e onde fazer o diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "23 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-celular-nao-carrega-curitiba.svg",
+    summary: "Guia completo sobre celular que não carrega em Curitiba: cabo e fonte, sujeira na entrada, bateria no fim da vida, circuito de carga, placa e software, com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Celular Não Carrega", "Carga Lenta", "Circuito de Carga", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde levar o celular que não carrega em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Celular não carrega é sempre problema no conector?", answer: "Não. O conector é uma causa comum, mas cabo e fonte com defeito, sujeira acumulada na entrada, bateria no fim da vida, falha no circuito de carga da placa e até erro de software produzem o mesmo sintoma. Só o teste com instrumentos mostra qual é o seu caso." },
+      { question: "Por que o celular carrega muito lento?", answer: "Carga lenta costuma vir de cabo ou fonte fracos ou danificados, sujeira no conector, bateria degradada ou o aparelho esquentando durante a carga. Se com um carregador de boa qualidade continua lento, vale fazer o diagnóstico." },
+      { question: "Posso limpar a entrada de carga com palito ou agulha?", answer: "Objetos de metal podem entortar ou quebrar os contatos internos e transformar sujeira simples em troca de conector. Não force nada dentro da entrada: a limpeza técnica é feita com ferramentas adequadas e sem custo no diagnóstico." },
+      { question: "Quanto custa consertar um celular que não carrega?", answer: "Depende da causa encontrada, por isso o diagnóstico é gratuito: a equipe testa cabo, conector, bateria e placa, apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Celular não carrega nem sempre é o conector</h2>
+      <p>Você pluga o carregador e nada acontece, a porcentagem sobe devagar demais ou o celular <strong>só carrega segurando o cabo em uma posição</strong>. A primeira suspeita costuma ser o conector de carga, e muitas vezes é ele mesmo. Mas o sintoma de <strong>celular que não carrega</strong> também aparece com cabo rompido por dentro, fonte fraca, sujeira compactada na entrada, bateria no fim da vida, falha no circuito de carga da placa e até erro de software depois de uma atualização.</p>
+      <p>Neste guia você entende cada causa, o que testar com segurança em casa e quando procurar a <strong>SUNCELL</strong> para o diagnóstico gratuito. Se o seu caso é folga ou mau contato visível no plugue, veja também nosso guia específico sobre conector de carga.</p>
+      <h2>As causas mais comuns de celular que não carrega</h2>
+      <ul>
+        <li><strong>Cabo ou fonte com defeito:</strong> cabo rompido internamente e fonte de baixa qualidade são a causa mais simples e a mais esquecida; teste sempre com outro conjunto confiável.</li>
+        <li><strong>Sujeira na entrada de carga:</strong> fiapos de bolso e poeira compactados impedem o plugue de encaixar até o fim e cortam o contato.</li>
+        <li><strong>Conector desgastado ou quebrado:</strong> anos de encaixes, puxões no cabo e oxidação afrouxam ou danificam os contatos internos.</li>
+        <li><strong>Bateria no fim da vida:</strong> bateria degradada pode recusar carga, carregar muito lento ou desligar logo depois de sair da tomada.</li>
+        <li><strong>Circuito de carga e placa:</strong> quedas, contato com água e carregadores ruins podem danificar o circuito que gerencia a energia na placa.</li>
+        <li><strong>Software:</strong> depois de atualizações ou travamentos, o sistema pode parar de reconhecer a carga até ser reiniciado ou reparado.</li>
+      </ul>
+      <h2>Testes seguros que você pode fazer</h2>
+      <p>Troque <strong>cabo e fonte por um conjunto de boa qualidade</strong> e teste em outra tomada. Reinicie o aparelho. Observe com uma lanterna se há <strong>sujeira visível na entrada</strong>, sem enfiar objeto nenhum nela. Anote o comportamento: não reconhece o cabo, reconhece e para, carrega lento ou só carrega desligado? Cada comportamento aponta para uma causa, e essa informação acelera o diagnóstico.</p>
+      <p>Evite forçar o plugue em ângulos, usar carregadores muito baratos sem proteção e continuar usando o celular com a entrada oxidada depois de molhar: o mau contato gera calor e pode danificar a placa, encarecendo um reparo que era simples.</p>
+      <h2>Quando procurar assistência</h2>
+      <p>Procure avaliação técnica se o celular <strong>não carrega com nenhum carregador, esquenta na entrada, mostra aviso de umidade sem ter molhado, carrega só em uma posição</strong> ou se o problema começou depois de queda ou contato com água. Nesses casos, insistir pode transformar sujeira ou conector em dano de placa e colocar seus dados em risco se a bateria zerar de vez.</p>
+      <h2>Como funciona o diagnóstico na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o aparelho é testado com instrumentos que medem a corrente de carga e avaliam cabo, conector, bateria e circuito de carga, um por um. O <strong>diagnóstico é gratuito</strong>: você descobre a causa real e só autoriza o serviço conhecendo o orçamento e a garantia. Nada é trocado por tentativa.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>Seu celular não carrega, carrega lento ou só carrega em uma posição? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte como o problema aparece. A gente orienta os primeiros testes e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  },
+  "troca-de-vidro-traseiro-de-celular-em-curitiba": {
+    slug: "troca-de-vidro-traseiro-de-celular-em-curitiba",
+    title: "Troca de Vidro Traseiro de Celular em Curitiba: Tampa Trincada Tem Conserto",
+    metaDescription: "Vidro traseiro do celular trincado ou tampa traseira quebrada em Curitiba? Veja os riscos de continuar usando, como funciona a troca e onde fazer com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "23 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-troca-de-vidro-traseiro-curitiba.svg",
+    summary: "Guia completo sobre troca de vidro traseiro de celular em Curitiba: riscos da tampa trincada para a bateria, a câmera e a vedação, diferença entre vidro e tampa completa e diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Troca de Vidro Traseiro", "Tampa Traseira Quebrada", "Conserto de Celular", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde trocar o vidro traseiro do celular em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Vidro traseiro trincado é só estética?", answer: "Não. A trinca solta fragmentos, corta a mão, perde a vedação contra poeira e respingos e expõe a bateria e os componentes internos a impactos e umidade. Quanto mais a trinca se espalha, maior o risco para o restante do aparelho." },
+      { question: "Troca só o vidro ou a tampa traseira inteira?", answer: "Depende do modelo e da extensão do dano. Em alguns aparelhos troca-se apenas o vidro traseiro; em outros, a peça é a tampa completa, que já inclui a área das câmeras. O diagnóstico confirma a peça correta para o seu modelo." },
+      { question: "A troca do vidro traseiro apaga meus dados?", answer: "Não. Fotos, conversas e aplicativos ficam na memória interna do aparelho, que não é mexida nesse reparo. Mesmo assim, manter o backup atualizado é sempre recomendado." },
+      { question: "Quanto custa trocar o vidro traseiro do celular?", answer: "O valor depende do modelo e da peça, por isso o diagnóstico é gratuito: a equipe confirma o dano, a peça certa e apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Vidro traseiro trincado não é só estética</h2>
+      <p>O celular caiu de costas, a tela ficou intacta e muita gente segue usando com a <strong>tampa traseira toda trincada</strong>. O problema é que o vidro traseiro faz parte da proteção do aparelho: trincado, ele <strong>solta fragmentos, machuca a mão, perde a vedação contra poeira e respingos</strong> e deixa bateria, câmera e placa expostos ao próximo impacto e à umidade do dia a dia.</p>
+      <p>Neste guia você entende os riscos de adiar a <strong>troca de vidro traseiro</strong>, a diferença entre trocar só o vidro ou a tampa completa e como funciona o reparo na <strong>SUNCELL</strong>.</p>
+      <h2>O que a tampa traseira quebrada pode causar</h2>
+      <ul>
+        <li><strong>Cortes e fragmentos:</strong> o vidro continua quebrando aos poucos e solta lascas nas bordas e no bolso.</li>
+        <li><strong>Perda da vedação:</strong> poeira e respingos que antes ficavam do lado de fora passam a entrar pelas trincas.</li>
+        <li><strong>Dano à bateria:</strong> sem a proteção rígida da tampa, um novo impacto atinge direto a parte traseira do aparelho, onde fica a bateria.</li>
+        <li><strong>Câmera desprotegida:</strong> em muitos modelos o vidro traseiro cobre também a área das lentes; trinca ali vira foto embaçada e lente riscada.</li>
+        <li><strong>Desvalorização:</strong> tampa quebrada derruba o valor de revenda e de troca do aparelho, mesmo com a tela perfeita.</li>
+      </ul>
+      <h2>Vidro traseiro ou tampa completa: qual é o seu caso?</h2>
+      <p>Em parte dos modelos, o <strong>vidro traseiro é uma peça separada</strong> e pode ser substituído sozinho. Em outros, vidro, moldura e área das câmeras formam a <strong>tampa traseira completa</strong>. Também há aparelhos com traseira em plástico ou metal, que amassam em vez de trincar e pedem outra avaliação. Por isso o diagnóstico confirma o modelo exato e a peça correta antes do orçamento: chame no WhatsApp informando marca e modelo para verificarmos a disponibilidade.</p>
+      <h2>Enquanto não troca: cuidados básicos</h2>
+      <p>Use uma <strong>capa que cubra bem as bordas</strong> para conter os fragmentos e proteger a mão. Evite praia, piscina e chuva com o aparelho trincado, porque a vedação já era. E não tente colar o vidro com cola comum: o produto pode escorrer para dentro, manchar a área da câmera e dificultar a troca depois.</p>
+      <h2>Como funciona a troca na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o aparelho passa por avaliação do dano e dos componentes ao redor da tampa, como câmera e bateria, antes da troca. O <strong>diagnóstico é gratuito</strong> e o orçamento, com as condições de garantia, é apresentado antes de você autorizar o serviço. Se a queda também afetou tela, câmera ou outro componente, você fica sabendo na mesma avaliação e decide tudo de uma vez, sem surpresa.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>O vidro traseiro do seu celular trincou ou a tampa está quebrada? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e, se puder, mande uma foto do dano. A gente confirma a peça e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  }
 
 };
