@@ -414,6 +414,8 @@ fs.writeFileSync(path.join(DIST_PATH, 'llms.txt'), intro + bairrosData.map(local
 - [Celular travando e lento em Curitiba](${LOCAL_SITE}/blog/celular-travando-e-lento-em-curitiba): memória cheia, atualização de software, bateria degradada e hardware, com diagnóstico gratuito.
 - [Celular não carrega em Curitiba](${LOCAL_SITE}/blog/celular-nao-carrega-em-curitiba): cabo, fonte, sujeira, bateria, circuito de carga e placa além do conector, com diagnóstico gratuito.
 - [Troca de vidro traseiro de celular em Curitiba](${LOCAL_SITE}/blog/troca-de-vidro-traseiro-de-celular-em-curitiba): riscos da tampa trincada, vidro ou tampa completa e proteção da câmera e da bateria, com diagnóstico gratuito.
+- [Celular sem som em Curitiba](${LOCAL_SITE}/blog/celular-sem-som-em-curitiba): alto-falante, auricular de ligação, microfone, chiado e oxidação, com diagnóstico gratuito.
+- [Troca de tela de Samsung em Curitiba](${LOCAL_SITE}/blog/troca-de-tela-de-samsung-em-curitiba): vidro ou display Galaxy, manchas e linhas na tela AMOLED e tipos de peça, com diagnóstico gratuito.
 - [Blog SUNCELL](${LOCAL_SITE}/blog): guias de compra e assistência técnica de celulares em Curitiba.\n\nConteúdo ampliado: ${LOCAL_SITE}/llms-full.txt\n`);
 fs.writeFileSync(path.join(DIST_PATH, 'llms-full.txt'), intro + bairrosData.map(local => `\n## ${local.nome}\nURL: ${LOCAL_SITE}${localPath(local)}\n${local.introducao}\n${localContext(local)}\n${localFaq(local).map(faq => `\n### ${faq.question}\n${faq.answer}`).join('\n')}`).join('\n'));
 

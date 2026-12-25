@@ -679,5 +679,93 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>O vidro traseiro do seu celular trincou ou a tampa está quebrada? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e, se puder, mande uma foto do dano. A gente confirma a peça e faz o diagnóstico gratuito do seu aparelho.</p>
     `
   }
+  ,
+  "celular-sem-som-em-curitiba": {
+    slug: "celular-sem-som-em-curitiba",
+    title: "Celular Sem Som em Curitiba: Alto-Falante, Microfone e Áudio de Ligação",
+    metaDescription: "Celular sem som, áudio de ligação baixo, microfone que ninguém ouve ou alto-falante chiando em Curitiba? Veja as causas e onde fazer o diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "25 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-celular-sem-som-curitiba.svg",
+    summary: "Guia completo sobre celular sem som em Curitiba: sujeira nas saídas, alto-falante danificado, microfone, auricular de ligação, oxidação e software, com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Celular Sem Som", "Alto-Falante", "Microfone de Celular", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde levar o celular sem som em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Celular sem som é sempre alto-falante queimado?", answer: "Não. Sujeira nas saídas de som, modo silencioso ou Não Perturbe, fone Bluetooth conectado, oxidação depois de contato com água e erro de software produzem o mesmo sintoma. O diagnóstico testa cada saída e cada microfone separadamente." },
+      { question: "Por que ouvem minha voz baixa ou picotando nas ligações?", answer: "Geralmente é sujeira ou dano no microfone principal, que fica na parte de baixo do aparelho, ou problema no microfone de redução de ruído. Capa mal encaixada também pode abafar o microfone." },
+      { question: "Posso limpar a saída de som com agulha ou palito?", answer: "Não. Objetos pontiagudos furam a telinha de proteção e empurram a sujeira para dentro, danificando o alto-falante. A limpeza técnica usa ferramentas adequadas e faz parte do diagnóstico gratuito." },
+      { question: "Quanto custa consertar o som do celular?", answer: "Depende da causa encontrada, por isso o diagnóstico é gratuito: a equipe testa alto-falante, auricular, microfones e placa, apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Celular sem som: qual parte do áudio falhou?</h2>
+      <p>O celular tem <strong>vários caminhos de áudio</strong>: o alto-falante de mídia, o auricular que você encosta no ouvido nas ligações, o viva-voz e dois ou mais microfones. Quando um deles falha, os sintomas são diferentes: <strong>vídeo sem som, ligação baixa, a outra pessoa não te ouve, áudio chiando ou distorcido</strong>. Identificar qual caminho falhou é o primeiro passo do conserto certo.</p>
+      <p>Neste guia você entende as causas de cada sintoma, os testes seguros que pode fazer e quando procurar a <strong>SUNCELL</strong> para o diagnóstico gratuito.</p>
+      <h2>Causas mais comuns por sintoma</h2>
+      <ul>
+        <li><strong>Nada sai som nenhum:</strong> modo silencioso, volume de mídia zerado, fone ou caixa Bluetooth conectados sem você perceber, ou falha geral de software.</li>
+        <li><strong>Mídia sem som, ligação normal:</strong> alto-falante principal danificado, sujo ou oxidado.</li>
+        <li><strong>Ligação baixa ou abafada:</strong> auricular de ligação obstruído por sujeira ou película mal aplicada cobrindo a saída.</li>
+        <li><strong>Ninguém te ouve:</strong> microfone principal sujo ou danificado, capa abafando a entrada ou microfone de redução de ruído com defeito.</li>
+        <li><strong>Som chiando ou distorcendo:</strong> alto-falante com a membrana rompida, comum depois de queda ou contato com água.</li>
+        <li><strong>Som falhou depois de molhar:</strong> oxidação nos contatos do alto-falante e dos microfones; quanto antes avaliar, melhor.</li>
+      </ul>
+      <h2>Testes seguros que você pode fazer</h2>
+      <p>Confira os <strong>volumes de mídia, ligação e toque</strong> separadamente nas configurações. Desligue o Bluetooth e teste de novo. Grave um <strong>áudio no gravador de voz</strong> e ouça: se a sua voz sai baixa ou picotando, o problema está no microfone. Teste uma ligação comum e outra no viva-voz: se só um dos dois falha, você já sabe qual saída está com problema. Reinicie o aparelho para descartar travamento de software.</p>
+      <p>Evite enfiar objetos nas saídas, soprar com força ou usar secador quente: calor e pressão danificam a membrana do alto-falante e as telinhas de proteção contra poeira.</p>
+      <h2>Quando procurar assistência</h2>
+      <p>Procure avaliação técnica se o som <strong>não volta com os testes, chia ou distorce, a ligação continua baixa, ninguém te ouve</strong> ou se a falha começou depois de queda ou contato com água. Na bancada, cada alto-falante e microfone é testado separadamente e a placa é verificada quando nenhum componente explica a falha.</p>
+      <h2>Como funciona o diagnóstico na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o aparelho passa por testes de áudio completos: alto-falante, auricular, microfones, limpeza técnica das saídas e verificação de oxidação. O <strong>diagnóstico é gratuito</strong>: você descobre a causa real e só autoriza o serviço conhecendo o orçamento e a garantia. Nada é trocado por tentativa.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>Seu celular ficou sem som, com a ligação baixa ou ninguém te ouve nas chamadas? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte qual som falhou. A gente orienta os primeiros testes e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  },
+  "troca-de-tela-de-samsung-em-curitiba": {
+    slug: "troca-de-tela-de-samsung-em-curitiba",
+    title: "Troca de Tela de Samsung em Curitiba: Galaxy Quebrado, Mancha e Touch Falhando",
+    metaDescription: "Tela de Samsung Galaxy quebrada, com mancha roxa ou preta, linhas verdes ou touch falhando em Curitiba? Veja os tipos de tela, os sinais e onde trocar com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "25 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-troca-de-tela-samsung-curitiba.svg",
+    summary: "Guia completo sobre troca de tela de Samsung em Curitiba: diferença entre vidro quebrado e display danificado, manchas e linhas na tela AMOLED, tipos de peça e diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Troca de Tela Samsung", "Tela Galaxy Quebrada", "Display AMOLED", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde trocar a tela do Samsung em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Quebrou só o vidro do meu Galaxy. Precisa trocar a tela inteira?", answer: "Depende do modelo e do dano. Em muitos Galaxy o vidro e o display são uma peça única; em outros casos dá para avaliar a troca só do vidro. O diagnóstico confirma o que o seu aparelho precisa antes do orçamento." },
+      { question: "O que é a mancha roxa ou preta que está crescendo na tela?", answer: "É sinal de display AMOLED danificado por dentro, geralmente depois de queda ou pressão. A mancha tende a se espalhar com o uso até a tela apagar de vez, por isso vale fazer backup e procurar avaliação logo." },
+      { question: "A troca de tela apaga meus dados?", answer: "Não. Fotos, conversas e aplicativos ficam na memória interna do aparelho, que não é apagada na troca da tela. Mesmo assim, se a tela ainda responde, fazer backup antes é sempre recomendado." },
+      { question: "Quanto custa trocar a tela de um Samsung?", answer: "O valor depende do modelo do Galaxy e do tipo de tela, por isso o diagnóstico é gratuito: a equipe confirma o dano, as opções de peça e apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Tela de Samsung quebrada: vidro ou display?</h2>
+      <p>Nos aparelhos <strong>Samsung Galaxy</strong>, a tela reúne vidro, camada de toque e display em um conjunto. Por isso uma queda pode gerar situações bem diferentes: <strong>só o vidro trincado com a imagem perfeita, manchas roxas ou pretas crescendo, linhas verdes na tela, touch falhando em uma faixa</strong> ou a tela apagada com o celular ainda vibrando e tocando. Cada caso pede uma avaliação própria.</p>
+      <p>Neste guia você entende os sinais de cada dano, os tipos de tela usados na troca e como funciona o reparo na <strong>SUNCELL</strong>. Para a visão geral de todas as marcas, veja também nosso guia de troca de tela de celular em Curitiba.</p>
+      <h2>Sinais de que o display do Galaxy foi atingido</h2>
+      <ul>
+        <li><strong>Mancha roxa, rosa ou preta crescendo:</strong> dano interno do display AMOLED; tende a se espalhar até apagar a tela.</li>
+        <li><strong>Linhas verdes ou brancas:</strong> falha nos contatos ou no painel depois de queda ou pressão, como sentar com o celular no bolso.</li>
+        <li><strong>Touch falhando em faixas:</strong> a camada de toque foi atingida mesmo sem trinca visível no vidro.</li>
+        <li><strong>Tela piscando ou com brilho estranho:</strong> dano progressivo do painel, comum depois de contato com água.</li>
+        <li><strong>Tela apagada, celular funcionando:</strong> você ouve notificações e sente vibração, mas o display não acende mais.</li>
+      </ul>
+      <h2>Tipos de tela na hora da troca</h2>
+      <p>Para muitos modelos Galaxy existem <strong>opções de peça com características diferentes</strong> de brilho, cores e sensibilidade do toque, incluindo telas com tecnologia AMOLED, como a original, e alternativas compatíveis. A escolha depende do modelo, do uso que você faz do aparelho e do seu orçamento. No diagnóstico, a equipe explica as opções disponíveis para o seu modelo, com as diferenças de cada uma, antes de você decidir.</p>
+      <p>Desconfie de orçamento fechado por mensagem sem ver o aparelho: sem confirmar modelo exato e extensão do dano, ninguém sabe se o seu caso é só vidro, tela completa ou se a queda afetou também a estrutura.</p>
+      <h2>Enquanto não troca: proteja seus dados</h2>
+      <p>Se a tela ainda responde, <strong>faça backup das fotos e conversas agora</strong>: mancha e falha de touch costumam piorar. Se o touch parou em uma faixa, tente girar a tela para alcançar os botões. Evite continuar pressionando um vidro muito trincado, que pode cortar o dedo e danificar ainda mais o display por baixo.</p>
+      <h2>Como funciona a troca na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o Galaxy passa por avaliação do vidro, do display, do toque e da estrutura antes da troca. Depois do reparo, a tela nova é testada em brilho, cores, toque em toda a superfície e sensores. O <strong>diagnóstico é gratuito</strong> e o orçamento, com as condições de garantia, é apresentado antes de você autorizar o serviço.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>A tela do seu Samsung quebrou, manchou ou o touch está falhando? Chame a SUNCELL no WhatsApp, informe o modelo do Galaxy e, se puder, mande uma foto da tela. A gente orienta o backup e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  }
 
 };
