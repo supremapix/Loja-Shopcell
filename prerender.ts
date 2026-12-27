@@ -416,6 +416,8 @@ fs.writeFileSync(path.join(DIST_PATH, 'llms.txt'), intro + bairrosData.map(local
 - [Troca de vidro traseiro de celular em Curitiba](${LOCAL_SITE}/blog/troca-de-vidro-traseiro-de-celular-em-curitiba): riscos da tampa trincada, vidro ou tampa completa e proteção da câmera e da bateria, com diagnóstico gratuito.
 - [Celular sem som em Curitiba](${LOCAL_SITE}/blog/celular-sem-som-em-curitiba): alto-falante, auricular de ligação, microfone, chiado e oxidação, com diagnóstico gratuito.
 - [Troca de tela de Samsung em Curitiba](${LOCAL_SITE}/blog/troca-de-tela-de-samsung-em-curitiba): vidro ou display Galaxy, manchas e linhas na tela AMOLED e tipos de peça, com diagnóstico gratuito.
+- [Troca de tela de Xiaomi em Curitiba](${LOCAL_SITE}/blog/troca-de-tela-de-xiaomi-em-curitiba): vidro ou display de Xiaomi, Redmi e Poco, manchas, linhas e touch falhando, com diagnóstico gratuito.
+- [Celular com tela preta em Curitiba](${LOCAL_SITE}/blog/celular-com-tela-preta-em-curitiba): aparelho vibrando e tocando sem imagem; causas em display, conector, bateria, placa e software, com diagnóstico gratuito.
 - [Blog SUNCELL](${LOCAL_SITE}/blog): guias de compra e assistência técnica de celulares em Curitiba.\n\nConteúdo ampliado: ${LOCAL_SITE}/llms-full.txt\n`);
 fs.writeFileSync(path.join(DIST_PATH, 'llms-full.txt'), intro + bairrosData.map(local => `\n## ${local.nome}\nURL: ${LOCAL_SITE}${localPath(local)}\n${local.introducao}\n${localContext(local)}\n${localFaq(local).map(faq => `\n### ${faq.question}\n${faq.answer}`).join('\n')}`).join('\n'));
 
