@@ -856,5 +856,92 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>Seu celular ficou com a tela preta, mas continua vibrando e tocando? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte o que aconteceu antes de apagar. A gente orienta os primeiros testes e faz o diagnóstico gratuito do seu aparelho.</p>
     `
   }
+  ,
+  "troca-de-bateria-de-xiaomi-em-curitiba": {
+    slug: "troca-de-bateria-de-xiaomi-em-curitiba",
+    title: "Troca de Bateria de Xiaomi em Curitiba: Redmi e Poco Descarregando Rápido ou Inchando",
+    metaDescription: "Bateria de Xiaomi, Redmi ou Poco descarregando rápido, desligando sozinha ou inchando em Curitiba? Veja os sinais, os riscos de adiar a troca e onde trocar com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "28 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-troca-de-bateria-xiaomi-curitiba.svg",
+    summary: "Guia completo sobre troca de bateria de Xiaomi em Curitiba: descarga rápida, desligamentos, porcentagem pulando, bateria inchada levantando a tela ou a tampa, riscos e como funciona a troca com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Troca de Bateria Xiaomi", "Bateria Redmi", "Bateria Poco Inchada", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde trocar a bateria do Xiaomi em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Quais os sinais de que a bateria do meu Redmi ou Poco precisa trocar?", answer: "Descarga muito rápida, desligar sozinho mesmo com carga, porcentagem pulando de uma hora para outra, demora para carregar, aparelho esquentando ao carregar e, o mais grave, bateria inchada levantando a tela ou a tampa traseira." },
+      { question: "Bateria inchada é perigoso continuar usando?", answer: "Sim. A bateria inchada pode danificar a tela por dentro, rachar a tampa e representa risco de segurança. O ideal é parar de carregar o aparelho, não pressionar a parte inchada e procurar a assistência o quanto antes." },
+      { question: "A troca de bateria apaga meus dados?", answer: "Não. Fotos, conversas e aplicativos ficam na memória interna do aparelho, que não é apagada na troca da bateria. Mesmo assim, fazer backup antes é sempre recomendado quando o aparelho ainda liga." },
+      { question: "Quanto custa trocar a bateria de um Xiaomi?", answer: "O valor depende do modelo (Xiaomi, Redmi ou Poco) e da bateria indicada para ele, por isso o diagnóstico é gratuito: a equipe confirma o estado da bateria atual, apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Bateria de Xiaomi no fim da vida: como reconhecer</h2>
+      <p>Com o tempo e os ciclos de carga, a bateria de qualquer <strong>Xiaomi, Redmi ou Poco</strong> perde capacidade. O problema é que muita gente confunde bateria gasta com defeito de tela, de carregador ou de software — e troca a peça errada. <strong>Descarga rápida, desligamentos inesperados, porcentagem que pula e aquecimento ao carregar</strong> são os sinais clássicos de que a bateria chegou ao limite.</p>
+      <p>Neste guia você aprende a identificar cada sinal, entende os riscos de adiar a troca e como funciona o serviço na <strong>SUNCELL</strong>. Para a visão geral de todas as marcas, veja também nosso guia de troca de bateria de celular em Curitiba.</p>
+      <h2>Sinais de bateria gasta em Xiaomi, Redmi e Poco</h2>
+      <ul>
+        <li><strong>Descarga rápida:</strong> o celular sai de manhã com 100% e não chega ao fim da tarde, mesmo com o mesmo uso de sempre.</li>
+        <li><strong>Desliga sozinho com carga:</strong> apaga com 20% ou 30% no visor e só volta a ligar no carregador.</li>
+        <li><strong>Porcentagem pulando:</strong> a carga cai de 60% para 30% em minutos ou sobe de forma estranha ao conectar o cabo.</li>
+        <li><strong>Demora para carregar ou não completa:</strong> fica horas no carregador e não chega a 100%, ou esquenta demais no processo.</li>
+        <li><strong>Bateria inchada:</strong> a tela ou a tampa traseira começam a levantar e aparece uma fresta na lateral; é o sinal mais urgente de todos.</li>
+        <li><strong>Travamentos e lentidão:</strong> com a bateria fraca, o aparelho reduz o desempenho para não desligar, e tudo fica mais lento.</li>
+      </ul>
+      <h2>Por que não adiar a troca</h2>
+      <p>Além do incômodo de viver preso ao carregador, a bateria gasta pode <strong>danificar outras peças</strong>: a inchada pressiona a tela por dentro e pode trincar o display, transformando uma troca de bateria em troca de bateria mais tela. O inchaço também é um <strong>risco de segurança</strong>. Se notar a tela ou a tampa levantando, pare de carregar o aparelho e procure avaliação.</p>
+      <p>Outro ponto: antes de concluir que é bateria, vale descartar outras causas — cabo e fonte com defeito, conector de carga sujo ou danificado e aplicativos consumindo em segundo plano. É exatamente isso que o diagnóstico faz.</p>
+      <h2>Como funciona a troca na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, a bateria é testada e o sistema de carga do aparelho é verificado antes da troca, para confirmar que a causa é mesmo a bateria. Depois da troca, o aparelho passa por testes de carga, descarga e temperatura. O <strong>diagnóstico é gratuito</strong> e o orçamento, com as condições de garantia, é apresentado antes de você autorizar o serviço. Seus dados ficam preservados.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>A bateria do seu Xiaomi, Redmi ou Poco não dura mais nada ou está inchando? Chame a SUNCELL no WhatsApp, informe o modelo e o que está acontecendo. A gente orienta os primeiros cuidados e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  },
+  "celular-esquentando-muito-em-curitiba": {
+    slug: "celular-esquentando-muito-em-curitiba",
+    title: "Celular Esquentando Muito em Curitiba: Causas em Bateria, Placa, Apps e Carregamento",
+    metaDescription: "Celular esquentando muito ao carregar, em jogos, em vídeos ou mesmo parado em Curitiba? Veja as causas em bateria, placa, aplicativos e carregador, os sinais de risco e onde fazer o diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "28 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-celular-esquentando-curitiba.svg",
+    summary: "Guia completo sobre celular esquentando muito em Curitiba: aquecimento ao carregar, em jogos e vídeos ou parado; causas em bateria gasta ou inchada, placa, aplicativos, carregador e software, sinais de risco e diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Celular Esquentando", "Superaquecimento Celular", "Bateria Esquentando", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde levar o celular que esquenta muito em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "É normal o celular esquentar?", answer: "Esquentar um pouco em jogos pesados, vídeos longos, gravação em alta resolução e durante o carregamento rápido é normal. Não é normal esquentar parado, ao carregar devagar, a ponto de incomodar a mão, desligar sozinho ou mostrar aviso de temperatura com frequência." },
+      { question: "Celular esquentando pode ser a bateria?", answer: "Pode. Bateria gasta ou inchada esquenta ao carregar e ao descarregar, e costuma vir junto com descarga rápida e desligamentos. Se a tela ou a tampa estiver levantando, pare de usar e carregar o aparelho e procure avaliação." },
+      { question: "O que posso testar antes de levar na assistência?", answer: "Tire a capinha durante a carga, use cabo e fonte confiáveis, feche aplicativos pesados em segundo plano, atualize o sistema e os apps e observe se o calor se concentra em um ponto específico, como perto da câmera ou na parte de baixo. Se o aquecimento continua, é hora do diagnóstico." },
+      { question: "Quanto custa consertar o celular que esquenta muito?", answer: "Depende da causa encontrada, por isso o diagnóstico é gratuito: a equipe testa bateria, carregamento, placa e software, apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Quando o calor do celular deixa de ser normal</h2>
+      <p>Todo celular esquenta um pouco em uso pesado. O sinal de alerta é quando o aparelho <strong>esquenta demais, esquenta parado, esquenta sempre no mesmo ponto</strong> ou começa a <strong>desligar sozinho, travar e descarregar rápido</strong> junto com o calor. Aí o aquecimento é sintoma de algo: <strong>bateria, placa, carregador, aplicativos ou software</strong>.</p>
+      <p>Neste guia você entende as causas mais comuns, os testes seguros que pode fazer em casa e quando procurar a <strong>SUNCELL</strong> para o diagnóstico gratuito.</p>
+      <h2>Causas mais comuns do superaquecimento</h2>
+      <ul>
+        <li><strong>Bateria gasta ou inchada:</strong> esquenta ao carregar e ao usar, vem com descarga rápida e pode levantar a tela ou a tampa.</li>
+        <li><strong>Carregador e cabo inadequados:</strong> fontes e cabos de procedência duvidosa forçam o circuito de carga e geram calor excessivo.</li>
+        <li><strong>Aplicativos em segundo plano:</strong> apps travados, sincronizações infinitas e jogos esquecidos abertos mantêm o processador trabalhando sem parar.</li>
+        <li><strong>Curto ou oxidação na placa:</strong> depois de contato com água ou queda, componentes danificados esquentam em um ponto específico do aparelho.</li>
+        <li><strong>Conector de carga com problema:</strong> sujeira ou dano no conector gera mau contato, faísca interna e calor na parte de baixo do celular.</li>
+        <li><strong>Software desatualizado ou com erro:</strong> sistema e apps antigos podem entrar em loop de processamento e aquecer mesmo com a tela apagada.</li>
+      </ul>
+      <h2>Testes seguros que você pode fazer</h2>
+      <p>Carregue o aparelho <strong>sem a capinha</strong>, com <strong>cabo e fonte confiáveis</strong>, e observe se o calor diminui. Feche os aplicativos pesados, reinicie o celular e mantenha <strong>sistema e aplicativos atualizados</strong>. Repare <strong>onde</strong> esquenta: calor espalhado em jogos costuma ser uso intenso; calor concentrado em um ponto, perto do conector ou da câmera, merece bancada.</p>
+      <p>Evite colocar o celular na geladeira, usar gelo ou continuar jogando e carregando ao mesmo tempo quando ele está muito quente: o choque térmico e a insistência podem condenar a bateria e a placa.</p>
+      <h2>Sinais de risco: procure assistência sem esperar</h2>
+      <p>Procure avaliação técnica se o celular <strong>mostra aviso de temperatura com frequência, desliga sozinho por calor, esquenta parado ou ao carregar devagar</strong>, se a <strong>tela ou a tampa está levantando</strong> ou se o aquecimento começou depois de <strong>queda ou contato com água</strong>. Na bancada, bateria, circuito de carga, placa e consumo do sistema são medidos para encontrar a causa real, sem trocar peça por tentativa.</p>
+      <h2>Como funciona o diagnóstico na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o aparelho passa por testes de bateria, carregamento, placa e software para identificar a origem do calor. O <strong>diagnóstico é gratuito</strong>: você descobre a causa e só autoriza o serviço conhecendo o orçamento e a garantia.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>Seu celular está esquentando muito, descarregando rápido ou desligando sozinho? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte quando o calor aparece. A gente orienta os primeiros testes e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  }
 
 };
