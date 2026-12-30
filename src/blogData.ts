@@ -943,5 +943,95 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>Seu celular está esquentando muito, descarregando rápido ou desligando sozinho? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte quando o calor aparece. A gente orienta os primeiros testes e faz o diagnóstico gratuito do seu aparelho.</p>
     `
   }
+  ,
+  "troca-de-bateria-de-samsung-em-curitiba": {
+    slug: "troca-de-bateria-de-samsung-em-curitiba",
+    title: "Troca de Bateria de Samsung em Curitiba: Galaxy Descarregando Rápido, Inchando ou Desligando",
+    metaDescription: "Bateria de Samsung Galaxy descarregando rápido, desligando sozinha ou inchando em Curitiba? Veja os sinais, os riscos de adiar a troca e onde trocar com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "30 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-troca-de-bateria-samsung-curitiba.svg",
+    summary: "Guia completo sobre troca de bateria de Samsung Galaxy em Curitiba: descarga rápida, desligamentos, porcentagem pulando, bateria inchada levantando a tela ou a tampa, riscos e como funciona a troca com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Troca de Bateria Samsung", "Bateria Galaxy", "Bateria Samsung Inchada", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde trocar a bateria do Samsung Galaxy em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Quais os sinais de que a bateria do meu Galaxy precisa trocar?", answer: "Descarga muito rápida, desligar sozinho mesmo com carga, porcentagem pulando, demora para carregar, aquecimento ao carregar e, o mais grave, bateria inchada levantando a tela ou a tampa traseira." },
+      { question: "Posso ver a saúde da bateria do Samsung nas configurações?", answer: "Em muitos modelos Galaxy dá para consultar informações da bateria nas configurações e no aplicativo Samsung Members, mas o diagnóstico completo é feito na bancada, testando a bateria e o circuito de carga do aparelho." },
+      { question: "A troca de bateria do Samsung apaga meus dados?", answer: "Não. Fotos, conversas e aplicativos ficam na memória interna do aparelho, que não é apagada na troca da bateria. Mesmo assim, fazer backup antes é sempre recomendado quando o aparelho ainda liga." },
+      { question: "Quanto custa trocar a bateria de um Samsung Galaxy?", answer: "O valor depende do modelo da linha Galaxy e da bateria indicada para ele, por isso o diagnóstico é gratuito: a equipe confirma o estado da bateria atual, apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Bateria de Samsung Galaxy no fim da vida: como reconhecer</h2>
+      <p>Com o tempo e os ciclos de carga, a bateria de qualquer <strong>Samsung Galaxy</strong> perde capacidade. Muita gente confunde bateria gasta com defeito de tela, de carregador ou de software — e troca a peça errada. <strong>Descarga rápida, desligamentos inesperados, porcentagem que pula e aquecimento ao carregar</strong> são os sinais clássicos de que a bateria chegou ao limite.</p>
+      <p>Neste guia você aprende a identificar cada sinal, entende os riscos de adiar a troca e como funciona o serviço na <strong>SUNCELL</strong>. Para a visão geral de todas as marcas, veja também nosso guia de troca de bateria de celular em Curitiba, e o guia específico de bateria de Xiaomi, Redmi e Poco.</p>
+      <h2>Sinais de bateria gasta no Galaxy</h2>
+      <ul>
+        <li><strong>Descarga rápida:</strong> o celular sai de manhã com 100% e não chega ao fim da tarde, mesmo com o mesmo uso de sempre.</li>
+        <li><strong>Desliga sozinho com carga:</strong> apaga com 20% ou 30% no visor e só volta a ligar no carregador.</li>
+        <li><strong>Porcentagem pulando:</strong> a carga cai de 60% para 30% em minutos ou sobe de forma estranha ao conectar o cabo.</li>
+        <li><strong>Demora para carregar ou não completa:</strong> fica horas no carregador e não chega a 100%, ou esquenta demais no processo.</li>
+        <li><strong>Bateria inchada:</strong> a tela ou a tampa traseira começam a levantar e aparece uma fresta na lateral; é o sinal mais urgente de todos.</li>
+        <li><strong>Travamentos e lentidão:</strong> com a bateria fraca, o aparelho reduz o desempenho para não desligar, e tudo fica mais lento.</li>
+      </ul>
+      <h2>Por que não adiar a troca</h2>
+      <p>Além do incômodo de viver preso ao carregador, a bateria gasta pode <strong>danificar outras peças</strong>: a inchada pressiona a tela por dentro e pode trincar o display AMOLED do Galaxy, transformando uma troca de bateria em troca de bateria mais tela. O inchaço também é um <strong>risco de segurança</strong>. Se notar a tela ou a tampa levantando, pare de carregar o aparelho e procure avaliação.</p>
+      <p>Outro ponto: antes de concluir que é bateria, vale descartar outras causas — cabo e fonte com defeito, conector de carga sujo ou danificado e aplicativos consumindo em segundo plano. É exatamente isso que o diagnóstico faz.</p>
+      <h2>Como funciona a troca na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, a bateria é testada e o sistema de carga do aparelho é verificado antes da troca, para confirmar que a causa é mesmo a bateria. Depois da troca, o aparelho passa por testes de carga, descarga e temperatura. O <strong>diagnóstico é gratuito</strong> e o orçamento, com as condições de garantia, é apresentado antes de você autorizar o serviço. Seus dados ficam preservados.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>A bateria do seu Samsung Galaxy não dura mais nada ou está inchando? Chame a SUNCELL no WhatsApp, informe o modelo e o que está acontecendo. A gente orienta os primeiros cuidados e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  },
+  "celular-nao-liga-em-curitiba": {
+    slug: "celular-nao-liga-em-curitiba",
+    title: "Celular Não Liga em Curitiba: Bateria, Botão, Tela, Placa ou Software — Como Descobrir",
+    metaDescription: "Celular não liga, não carrega, não dá sinal de vida ou ficou na tela preta em Curitiba? Veja as causas em bateria, botão power, tela, placa e software, os testes seguros e onde fazer o diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "30 de Dezembro de 2026",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-celular-nao-liga-curitiba.svg",
+    summary: "Guia completo sobre celular que não liga em Curitiba: aparelho sem nenhum sinal de vida, que não carrega, que vibra mas não acende ou que travou na logo; causas em bateria, botão power, tela, conector, placa e software, testes seguros e diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Celular Não Liga", "Celular Não Carrega", "Celular Morto", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde levar o celular que não liga em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Celular que não liga tem conserto?", answer: "Na maioria dos casos, sim. As causas mais comuns são bateria totalmente descarregada ou danificada, conector de carga com problema, tela apagada com o aparelho funcionando por dentro, botão power com defeito e, nos casos mais sérios, placa ou software. O diagnóstico na bancada identifica a causa real." },
+      { question: "O que posso testar antes de levar na assistência?", answer: "Deixe o aparelho carregando por pelo menos 30 minutos com cabo e fonte confiáveis, teste outra tomada e outro cabo, e tente ligar segurando o botão power por mais tempo. Se ele vibra ou toca mas a tela continua preta, o problema pode ser a tela, não o aparelho todo." },
+      { question: "Vou perder minhas fotos e conversas se o celular não liga?", answer: "Na maioria dos consertos, não: fotos, conversas e aplicativos ficam na memória interna, que não é apagada na troca de bateria, tela, conector ou botão. Casos de placa e software são avaliados individualmente no diagnóstico, e a equipe informa antes qualquer risco aos dados." },
+      { question: "Quanto custa consertar um celular que não liga?", answer: "Depende da causa encontrada, por isso o diagnóstico é gratuito: a equipe testa bateria, carregamento, tela, botão e placa, apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Celular apagou e não liga mais: por onde começar</h2>
+      <p>Poucas coisas assustam tanto quanto apertar o botão e o celular <strong>não dar nenhum sinal de vida</strong>: tela preta, sem carregar, sem vibrar, sem acender o LED. A boa notícia é que, na maioria dos casos, o aparelho tem conserto — e a causa costuma ser mais simples do que parece: <strong>bateria, conector de carga, tela, botão power, placa ou software</strong>.</p>
+      <p>Neste guia você entende cada causa, os testes seguros que pode fazer em casa e quando procurar a <strong>SUNCELL</strong> para o diagnóstico gratuito. Se o seu caso é a tela preta com o aparelho ligando, vibrando ou tocando, veja também nosso guia de celular com tela preta em Curitiba.</p>
+      <h2>Primeiros testes seguros</h2>
+      <ul>
+        <li><strong>Carregue por 30 minutos:</strong> bateria totalmente zerada pode demorar a mostrar qualquer sinal; use cabo e fonte confiáveis e teste outra tomada.</li>
+        <li><strong>Troque cabo e fonte:</strong> carregador com defeito é uma das causas mais comuns de celular que parece morto.</li>
+        <li><strong>Segure o power por mais tempo:</strong> pressione o botão liga/desliga por 15 a 30 segundos para forçar a inicialização em caso de travamento de software.</li>
+        <li><strong>Observe os sinais:</strong> se vibra, toca ou esquenta ao carregar, o aparelho está vivo por dentro — a suspeita passa a ser a tela ou o conector dela.</li>
+      </ul>
+      <p>Evite abrir o aparelho em casa, usar carregadores de procedência duvidosa por horas seguidas ou insistir em ligar um celular que caiu na água: a oxidação avança com o tempo e com a corrente elétrica.</p>
+      <h2>Causas mais comuns do celular que não liga</h2>
+      <ul>
+        <li><strong>Bateria zerada ou danificada:</strong> bateria gasta, inchada ou em curto não entrega energia e o aparelho não reage a nada.</li>
+        <li><strong>Conector de carga com problema:</strong> sujeira, folga ou dano no conector impedem a carga e o celular apaga de vez quando a bateria acaba.</li>
+        <li><strong>Tela apagada:</strong> depois de queda, o display pode parar de mostrar imagem com o aparelho funcionando — liga, vibra e recebe chamadas, mas a tela fica preta.</li>
+        <li><strong>Botão power com defeito:</strong> desgaste ou dano interno no botão impede ligar e desligar o aparelho.</li>
+        <li><strong>Placa com curto ou oxidação:</strong> depois de contato com água ou queda forte, componentes da placa podem entrar em curto e bloquear a inicialização.</li>
+        <li><strong>Software travado:</strong> atualização interrompida ou erro de sistema pode deixar o celular travado na logo ou sem resposta.</li>
+      </ul>
+      <h2>Como funciona o diagnóstico na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o aparelho é testado com fonte de bancada e multímetro para medir o consumo de energia, e bateria, carregamento, tela, botão e placa são verificados em sequência, até encontrar a causa real — sem trocar peça por tentativa. O <strong>diagnóstico é gratuito</strong>: você descobre o que aconteceu e só autoriza o serviço conhecendo o orçamento e a garantia. Na maioria dos consertos, seus dados ficam preservados.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>Seu celular não liga, não carrega ou ficou na tela preta? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte o que aconteceu antes de ele apagar. A gente orienta os primeiros testes e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  }
 
 };

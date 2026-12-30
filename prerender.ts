@@ -420,6 +420,8 @@ fs.writeFileSync(path.join(DIST_PATH, 'llms.txt'), intro + bairrosData.map(local
 - [Celular com tela preta em Curitiba](${LOCAL_SITE}/blog/celular-com-tela-preta-em-curitiba): aparelho vibrando e tocando sem imagem; causas em display, conector, bateria, placa e software, com diagnóstico gratuito.
 - [Troca de bateria de Xiaomi em Curitiba](${LOCAL_SITE}/blog/troca-de-bateria-de-xiaomi-em-curitiba): bateria de Xiaomi, Redmi e Poco descarregando rápido, desligando ou inchando, com diagnóstico gratuito.
 - [Celular esquentando muito em Curitiba](${LOCAL_SITE}/blog/celular-esquentando-muito-em-curitiba): causas do superaquecimento em bateria, placa, aplicativos, carregador e software, com diagnóstico gratuito.
+- [Troca de bateria de Samsung em Curitiba](${LOCAL_SITE}/blog/troca-de-bateria-de-samsung-em-curitiba): bateria de Samsung Galaxy descarregando rápido, desligando ou inchando, com diagnóstico gratuito.
+- [Celular não liga em Curitiba](${LOCAL_SITE}/blog/celular-nao-liga-em-curitiba): causas em bateria, botão power, tela, conector, placa e software, com diagnóstico gratuito.
 - [Blog SUNCELL](${LOCAL_SITE}/blog): guias de compra e assistência técnica de celulares em Curitiba.\n\nConteúdo ampliado: ${LOCAL_SITE}/llms-full.txt\n`);
 fs.writeFileSync(path.join(DIST_PATH, 'llms-full.txt'), intro + bairrosData.map(local => `\n## ${local.nome}\nURL: ${LOCAL_SITE}${localPath(local)}\n${local.introducao}\n${localContext(local)}\n${localFaq(local).map(faq => `\n### ${faq.question}\n${faq.answer}`).join('\n')}`).join('\n'));
 
