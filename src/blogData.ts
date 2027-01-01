@@ -1033,5 +1033,94 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
       <p>Seu celular não liga, não carrega ou ficou na tela preta? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte o que aconteceu antes de ele apagar. A gente orienta os primeiros testes e faz o diagnóstico gratuito do seu aparelho.</p>
     `
   }
+  ,
+  "troca-de-bateria-de-motorola-em-curitiba": {
+    slug: "troca-de-bateria-de-motorola-em-curitiba",
+    title: "Troca de Bateria de Motorola em Curitiba: Moto G Descarregando Rápido, Inchando ou Desligando",
+    metaDescription: "Bateria de Motorola Moto G ou Edge descarregando rápido, desligando sozinha ou inchando em Curitiba? Veja os sinais, os riscos de adiar a troca e onde trocar com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "1 de Janeiro de 2027",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-troca-de-bateria-motorola-curitiba.svg",
+    summary: "Guia completo sobre troca de bateria de Motorola em Curitiba: descarga rápida nos Moto G e Edge, desligamentos, porcentagem pulando, bateria inchada levantando a tela ou a tampa, riscos e como funciona a troca com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Troca de Bateria Motorola", "Bateria Moto G", "Bateria Motorola Inchada", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde trocar a bateria do Motorola em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Quais os sinais de que a bateria do meu Moto G precisa trocar?", answer: "Descarga muito rápida, desligar sozinho mesmo com carga, porcentagem pulando, demora para carregar, aquecimento ao carregar e, o mais grave, bateria inchada levantando a tela ou a tampa traseira." },
+      { question: "A troca de bateria do Motorola apaga meus dados?", answer: "Não. Fotos, conversas e aplicativos ficam na memória interna do aparelho, que não é apagada na troca da bateria. Mesmo assim, fazer backup antes é sempre recomendado quando o aparelho ainda liga." },
+      { question: "Bateria inchada do Motorola é perigosa?", answer: "Sim, é o sinal mais urgente: a bateria inchada pressiona a tela por dentro, pode trincar o display e representa risco de segurança. Pare de carregar o aparelho e procure avaliação o quanto antes." },
+      { question: "Quanto custa trocar a bateria de um Motorola?", answer: "O valor depende do modelo, Moto G, Moto E ou Edge, e da bateria indicada para ele, por isso o diagnóstico é gratuito: a equipe confirma o estado da bateria atual, apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Bateria de Motorola no fim da vida: como reconhecer</h2>
+      <p>Os <strong>Motorola Moto G, Moto E e Edge</strong> são conhecidos pela bateria que dura o dia todo quando novos. Com o tempo e os ciclos de carga, essa autonomia cai — e muita gente confunde bateria gasta com defeito de tela, de carregador ou de software. <strong>Descarga rápida, desligamentos inesperados, porcentagem que pula e aquecimento ao carregar</strong> são os sinais clássicos de que a bateria chegou ao limite.</p>
+      <p>Neste guia você aprende a identificar cada sinal, entende os riscos de adiar a troca e como funciona o serviço na <strong>SUNCELL</strong>. Para a visão geral de todas as marcas, veja também nosso guia de troca de bateria de celular em Curitiba, e os guias específicos de bateria de Samsung Galaxy e de Xiaomi, Redmi e Poco.</p>
+      <h2>Sinais de bateria gasta no Motorola</h2>
+      <ul>
+        <li><strong>Descarga rápida:</strong> o celular sai de manhã com 100% e não chega ao fim da tarde, mesmo com o mesmo uso de sempre.</li>
+        <li><strong>Desliga sozinho com carga:</strong> apaga com 20% ou 30% no visor e só volta a ligar no carregador.</li>
+        <li><strong>Porcentagem pulando:</strong> a carga cai de 60% para 30% em minutos ou sobe de forma estranha ao conectar o cabo.</li>
+        <li><strong>Demora para carregar ou não completa:</strong> fica horas no carregador e não chega a 100%, ou esquenta demais no processo.</li>
+        <li><strong>Bateria inchada:</strong> a tela ou a tampa traseira começam a levantar e aparece uma fresta na lateral; é o sinal mais urgente de todos.</li>
+        <li><strong>Travamentos e lentidão:</strong> com a bateria fraca, o aparelho reduz o desempenho para não desligar, e tudo fica mais lento.</li>
+      </ul>
+      <h2>Por que não adiar a troca</h2>
+      <p>Além do incômodo de viver preso ao carregador, a bateria gasta pode <strong>danificar outras peças</strong>: a inchada pressiona a tela por dentro e pode trincar o display, transformando uma troca de bateria em troca de bateria mais tela. O inchaço também é um <strong>risco de segurança</strong>. Se notar a tela ou a tampa levantando, pare de carregar o aparelho e procure avaliação.</p>
+      <p>Outro ponto: antes de concluir que é bateria, vale descartar outras causas — cabo e fonte com defeito, conector de carga sujo ou danificado e aplicativos consumindo em segundo plano. É exatamente isso que o diagnóstico faz.</p>
+      <h2>Como funciona a troca na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, a bateria é testada e o sistema de carga do aparelho é verificado antes da troca, para confirmar que a causa é mesmo a bateria. Depois da troca, o aparelho passa por testes de carga, descarga e temperatura. O <strong>diagnóstico é gratuito</strong> e o orçamento, com as condições de garantia, é apresentado antes de você autorizar o serviço. Seus dados ficam preservados.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>A bateria do seu Motorola não dura mais nada ou está inchando? Chame a SUNCELL no WhatsApp, informe o modelo e o que está acontecendo. A gente orienta os primeiros cuidados e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  },
+  "celular-caiu-e-quebrou-a-tela-em-curitiba": {
+    slug: "celular-caiu-e-quebrou-a-tela-em-curitiba",
+    title: "Celular Caiu e Quebrou a Tela em Curitiba: O Que Fazer, Riscos de Continuar Usando e Como é o Conserto",
+    metaDescription: "Celular caiu e quebrou a tela em Curitiba? Veja o que fazer na hora, os riscos de continuar usando com o vidro trincado, a diferença entre vidro e display e onde consertar com diagnóstico gratuito na SUNCELL.",
+    category: "Assistência Técnica",
+    date: "1 de Janeiro de 2027",
+    author: "Equipe Especializada SUNCELL",
+    readTime: "6 min de leitura",
+    image: "https://www.xiaomishopcell.com/images/blog-celular-caiu-quebrou-tela-curitiba.svg",
+    summary: "Guia completo sobre celular que caiu e quebrou a tela em Curitiba: primeiros cuidados após a queda, riscos de continuar usando com vidro trincado ou touch falhando, diferença entre trocar só o vidro e trocar o display completo e como funciona o conserto com diagnóstico gratuito nas lojas SUNCELL no Guaíra e no Alto Boqueirão.",
+    tags: ["Celular Caiu", "Tela Quebrada", "Troca de Tela", "Assistência Técnica Curitiba"],
+    faq: [
+      { question: "Onde consertar a tela quebrada do celular em Curitiba?", answer: "Na SUNCELL, dentro do Mercado Goes: unidade Guaíra, na Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, e unidade Alto Boqueirão, na R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961. Atendimento de segunda a sábado, das 9h às 19h, com diagnóstico gratuito." },
+      { question: "Quebrou só o vidro ou o display inteiro?", answer: "Se a imagem aparece normal, sem manchas e o touch responde em toda a tela, o dano pode ser só no vidro. Manchas, linhas, tela preta em parte do visor ou touch falhando indicam dano no display. O diagnóstico na bancada confirma qual peça foi atingida." },
+      { question: "Posso continuar usando o celular com a tela trincada?", answer: "Não é recomendado: os cacos podem cortar o dedo, a trinca se espalha com o uso, poeira e umidade entram pela rachadura e podem danificar o display e a placa, e o touch tende a piorar. Quanto antes consertar, menor o risco de o dano aumentar." },
+      { question: "A troca de tela apaga meus dados?", answer: "Não. Fotos, conversas e aplicativos ficam na memória interna do aparelho, que não é apagada na troca da tela. Se o aparelho ainda liga, fazer backup antes é sempre uma boa precaução." },
+      { question: "Quanto custa trocar a tela de um celular que caiu?", answer: "O valor depende da marca, do modelo e de qual peça foi danificada, vidro ou display completo, por isso o diagnóstico é gratuito: a equipe avalia o dano, apresenta o orçamento e a garantia antes de qualquer serviço, sem compromisso." }
+    ],
+    contentHtml: `
+      <h2>Celular caiu e a tela quebrou: calma, tem conserto</h2>
+      <p>É o acidente mais comum com celular: escorregou da mão, caiu do bolso ou da mesa e a <strong>tela trincou</strong>. A primeira dúvida é sempre a mesma: quebrou só o vidro ou o display inteiro? E a segunda: posso continuar usando assim? Neste guia você confere os <strong>primeiros cuidados após a queda</strong>, os riscos de adiar o conserto e como funciona a troca na <strong>SUNCELL</strong>.</p>
+      <p>Para detalhes por marca, veja também nossos guias de troca de tela de celular em Curitiba, troca de tela de iPhone, troca de tela de Samsung e troca de tela de Xiaomi. Se a tela ficou preta depois da queda, veja o guia de celular com tela preta.</p>
+      <h2>Primeiros cuidados logo após a queda</h2>
+      <ul>
+        <li><strong>Verifique o touch e a imagem:</strong> passe o dedo (com cuidado, longe dos cacos soltos) por toda a tela e veja se responde em todos os cantos e se a imagem está completa, sem manchas ou linhas.</li>
+        <li><strong>Faça backup se o aparelho funciona:</strong> fotos e conversas ficam na memória interna, mas com a tela funcionando é o melhor momento para garantir uma cópia.</li>
+        <li><strong>Proteja a tela:</strong> uma película ou até fita adesiva transparente sobre a trinca segura os cacos e evita cortes enquanto você não conserta.</li>
+        <li><strong>Não pressione a parte trincada:</strong> apertar o vidro quebrado pode espalhar a trinca e danificar o display que estava bom.</li>
+      </ul>
+      <h2>Vidro ou display: qual peça quebrou?</h2>
+      <p>A tela do celular é um conjunto: o <strong>vidro</strong> por fora e o <strong>display</strong> logo abaixo, que mostra a imagem e capta o toque. Quando só o vidro trinca e imagem e touch seguem perfeitos, o dano é menor. Quando aparecem <strong>manchas, linhas coloridas, pontos pretos, tela apagada em parte do visor ou touch falhando</strong>, o display também foi atingido e a troca é do conjunto. Só o diagnóstico na bancada confirma com certeza qual é o seu caso.</p>
+      <h2>Riscos de continuar usando com a tela quebrada</h2>
+      <ul>
+        <li><strong>Cortes nos dedos:</strong> os cacos do vidro trincado machucam no uso diário.</li>
+        <li><strong>A trinca se espalha:</strong> novas quedas, pressão no bolso e variação de temperatura fazem a rachadura crescer.</li>
+        <li><strong>Entrada de poeira e umidade:</strong> pela rachadura entram sujeira e água, que podem oxidar a placa e transformar um conserto de tela em um problema maior.</li>
+        <li><strong>Touch piora com o tempo:</strong> áreas que hoje respondem podem parar, e você pode ficar sem acesso ao aparelho justamente quando mais precisa.</li>
+      </ul>
+      <h2>Como funciona o conserto na SUNCELL</h2>
+      <p>Na <strong>SUNCELL Assistência Técnica</strong>, o aparelho é avaliado para confirmar se o dano é só no vidro ou também no display, e se a queda afetou outras peças, como câmera, bateria ou carcaça. Depois da troca, tela, touch e sensores são testados na sua frente. O <strong>diagnóstico é gratuito</strong> e o orçamento, com as condições de garantia, é apresentado antes de você autorizar o serviço. Seus dados ficam preservados.</p>
+      <h2>Duas lojas em Curitiba: no Guaíra e no Alto Boqueirão</h2>
+      <p>As duas unidades ficam dentro do <strong>Mercado Goes</strong>, de segunda a sábado, das 9h às 19h. No <strong>Guaíra</strong>, Rua Maria Moscardi Fanini, 261, WhatsApp (41) 99917-6640, prático para quem vem do Centro e de bairros como no Água Verde, no Portão e no Batel. No <strong>Alto Boqueirão</strong>, R. Pastor Antônio Polito, 1805, WhatsApp (41) 99750-1961, ideal para quem está no Boqueirão, no Xaxim, no Pinheirinho, no Sítio Cercado e em toda a região sul.</p>
+      <p>Quem mora em São José dos Pinhais, Pinhais, Colombo, Araucária e outras cidades da Região Metropolitana também encontra atendimento nas duas lojas. Confira aqui no site as páginas por bairro e cidade para escolher a unidade mais perto do seu trajeto.</p>
+      <p>Seu celular caiu e a tela quebrou? Chame a SUNCELL no WhatsApp, informe a marca e o modelo e conte como ficou a tela. A gente orienta os primeiros cuidados e faz o diagnóstico gratuito do seu aparelho.</p>
+    `
+  }
 
 };
